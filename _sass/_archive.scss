@@ -287,3 +287,41 @@
     margin: 1.25rem 0 0.4rem;
   }
 }
+
+/* Separate neighboring records, keeping each title and its details together. */
+.archive {
+  .cv-records {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  > .list__item, #china-patents article, .cv-records > li {
+    margin: 0;
+    padding: 1.15rem 0;
+
+    .archive__item-title { margin-top: 0; }
+    p { margin: 0.55rem 0 0; }
+  }
+
+  > .list__item + .list__item,
+  #china-patents article + article,
+  .cv-records > li + li,
+  #work-experience + ul > li + li {
+    border-top: 1px solid #b8cbd1;
+  }
+
+  #work-experience + ul > li {
+    padding: 0.9rem 0;
+    margin: 0;
+    > ul { margin-bottom: 0; }
+  }
+
+  > h2, #china-patents h2 {
+    margin-bottom: 0.4rem;
+    border-bottom: 2px solid #568493;
+  }
+
+  #china-patents h3 { margin-bottom: 0; }
+  #china-patents article p { margin: 0.55rem 0 0; }
+}

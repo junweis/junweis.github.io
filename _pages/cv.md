@@ -48,7 +48,7 @@ Work experience
 
 Teaching
 ------
-<ul>
+<ul class="cv-records">
 {% for course in site.teaching reversed %}
 <li><strong class="archive__item-title"><a href="{{ base_path }}{{ course.url }}">{{ course.title }}</a></strong> · <span class="entry-meta">{{ course.period | default: course.date | escape }}</span><br>
 {% if course.type == "Sessional Instructor" %}{{ course.type }}, {% endif %}{{ course.venue }}{% if course.course_name %} · {{ course.course_name }}{% endif %}</li>
@@ -57,7 +57,7 @@ Teaching
 
 Publications
 ------
-  <ul>{% for post in site.publications reversed %}
+  <ul class="cv-records">{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
 
@@ -69,6 +69,6 @@ Talks
 ------
 [View talk locations on the map](/talkmap.html)
 
-  <ul>{% for post in site.talks reversed %}
+  <ul class="cv-records">{% for post in site.talks reversed %}
     {% include archive-single-talk-cv.html %}
   {% endfor %}</ul>

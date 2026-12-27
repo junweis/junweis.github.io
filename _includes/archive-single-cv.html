@@ -12,9 +12,8 @@
   {% assign title = post.title %}
 {% endif %}
 
-<div class="{{ include.type | default: "list" }}__item">
+<li class="list__item">
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <li>
     {% if include.type == "grid" and teaser %}
       <div class="archive__item-teaser">
         <img src=
@@ -38,6 +37,5 @@
     {% endif %}
     {% if post.collection == 'patents' %}{% include patent-meta.html record=post %}{% endif %}
     {% if post.venue%}<p class="archive__item-excerpt" itemprop="description">{{ post.citation }}{% if post.collection == 'publications' and post.paperurl %} <a href="{{ post.paperurl | replace: 'http://junweis.github.io', 'https://junweis.github.io' }}">{% if post.paperurl contains '.pdf' %}PDF{% else %}Thesis{% endif %}</a>{% endif %}</p> {% endif %}
-    </li>
  </article>
-</div>
+</li>
