@@ -48,9 +48,7 @@ Publications
 
 Patents
 ======
-  <ul>{% for post in site.patents %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+{% include patent-list.html cv=true %}
 
 Talks
 ======
