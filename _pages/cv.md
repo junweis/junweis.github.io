@@ -11,17 +11,23 @@ redirect_from:
 
 Education
 ======
-* B.S. in Computer Science, Peking University, 2011
-* M.S. in Computer Vision, Western University, 2013
-* Ph.D in Human-Computer Interaction, Simon Fraser University, 2019
+* **Ph.D. in Human-Computer Interaction**, Simon Fraser University, 2019
+* **M.Sc. in Computer Science**, Western University, 2012 (machine learning and computer vision)
+* **B.Sc. in Intelligence Science and Technology**, Peking University, 2011
 
 Work experience
 ======
-* Oct 2019 - Present: HCI Researcher at Huawei HMI Lab
-  * Been project manager for 3 VR-related projects that led to publications to top conferences, worked hands-on on development (C# & Java), user experiment design, paper writing, etc.
-  * Led a R&D project of designing an input device for remote interaction with large displays, worked on quick prototyping, users studies, and patent filing.
-  * Led a R&D project of touchscreen input classification using deep learning (Python & TensorFlow).
-  * Applied for 5+ HCI-related patents.
+* **Associate Research Fellow**, Ningbo Institute of Digital Twin, Eastern Institute of Technology · Jan 2026 – Present
+  * Lead research on wearable devices that recognize objects and detect actions in first-person video for industrial assembly.
+  * Led two successful research proposals on trustworthy digital twins for cities and immersive tools for creating 3D scenes.
+
+* **Sessional Instructor**, University of Toronto · Sep–Dec 2025
+  * Taught [CCT 202 – Human-Machine Communication]({{ base_path }}/teaching/2025-uoft-cct202), covering perception, communication theory, ethics and privacy in AI and extended reality.
+
+* **Research Scientist**, Huawei HMI Lab · Oct 2019 – Apr 2025
+  * Led a five-person team that developed a pointing remote for large displays, from early prototypes through production.
+  * Led research on touchscreen input classification using deep learning.
+  * Collaborated with university researchers on interaction techniques for virtual reality and wearable devices. Designed user studies and co-authored papers published at CHI and UbiComp.
 
 * Sep 2014 - Sep 2019: Research Assistant at VVISE Lab, Simon Fraser University
   * Used Unity engine, C#, and GPU programming to develop two novel interaction techniques for positioning of 3D objects, which profoundly outperformed industry standard approach.
@@ -40,6 +46,15 @@ Work experience
   * Used machine learning and computer vision algorithms to automatically detect and classify epilepsy lesions from digitized MRI images. Achieved 93% accuracy. Programmed with C++ and MATLAB.
   * Classified different human actions from video sequences with machine learning methods using MATLAB.
 
+Teaching
+======
+<ul>
+{% for course in site.teaching reversed %}
+<li><strong class="archive__item-title"><a href="{{ base_path }}{{ course.url }}">{{ course.title }}</a></strong> · <span class="entry-meta">{{ course.period | default: course.date | escape }}</span><br>
+{% if course.type == "Sessional Instructor" %}{{ course.type }}, {% endif %}{{ course.venue }}{% if course.course_name %} · {{ course.course_name }}{% endif %}</li>
+{% endfor %}
+</ul>
+
 Publications
 ======
   <ul>{% for post in site.publications %}
@@ -52,12 +67,6 @@ Patents
 
 Talks
 ======
-  <ul>{% for post in site.talks %}
+  <ul>{% for post in site.talks reversed %}
     {% include archive-single-talk-cv.html %}
-  {% endfor %}</ul>
-
-Teaching
-======
-  <ul>{% for post in site.teaching %}
-    {% include archive-single-cv.html %}
   {% endfor %}</ul>

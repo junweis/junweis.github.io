@@ -33,5 +33,12 @@ var addressPoints = [
     "Guangzhou, China",
     22.8916128,
     113.4790189
+  ],
+  [
+    "Ningbo, China",
+    29.8683,
+    121.5440,
+    "/talks/2026-01-29-Ningbo",
+    "January 29, 2026 · Research Talk"
   ]
 ];
