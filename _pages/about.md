@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I’m Junwei Sun (孙军渭), an Associate Research Fellow at the Ningbo Institute of Digital Twin, Eastern Institute of Technology. I study how people use hand movements and everyday tools to interact with computers, from moving an object in virtual reality to pointing at a screen across a room.
+I’m Junwei Sun (孙军渭), an Associate Research Fellow at the Ningbo Institute of Digital Twin, Eastern Institute of Technology. My research in human-computer interaction explores how people and intelligent systems can understand and respond to one another. I design and evaluate technologies that help people learn, create and work across physical and virtual environments, from wearable devices and immersive interfaces to digital twins.
 
 ## Research
 

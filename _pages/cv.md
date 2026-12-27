@@ -11,8 +11,8 @@ redirect_from:
 
 Education
 ------
-* **Ph.D. in Human-Computer Interaction**, Simon Fraser University, 2019
-* **M.Sc. in Computer Science**, Western University, 2012 (machine learning and computer vision)
+* **[Ph.D. in Human-Computer Interaction](/publications/2019-09-23-SFUThesis)**, Simon Fraser University, 2019
+* **[M.Sc. in Computer Science](/publications/2012-12-21-UWOThesis)**, Western University, 2012 (machine learning and computer vision)
 * **B.Sc. in Intelligence Science and Technology**, Peking University, 2011
 
 Work experience
@@ -25,15 +25,15 @@ Work experience
   * Taught [CCT 202 – Human-Machine Communication]({{ base_path }}/teaching/2025-uoft-cct202), covering perception, communication theory, ethics and privacy in AI and extended reality.
 
 * **Research Scientist**, Huawei HMI Lab · Oct 2019 – Apr 2025
-  * Led a five-person team that developed a pointing remote for large displays, from early prototypes through production.
+  * Led a five-person team that developed a [pointing remote for large displays](/patents/2024-09-19-Devices), from early prototypes through production.
   * Led research on touchscreen input classification using deep learning.
   * Collaborated with university researchers on interaction techniques for virtual reality and wearable devices. Designed user studies and co-authored papers published at CHI and UbiComp.
 
 * Sep 2014 - Sep 2019: Research Assistant at VVISE Lab, Simon Fraser University
-  * Used Unity engine, C#, and GPU programming to develop two novel interaction techniques for positioning of 3D objects, which profoundly outperformed industry standard approach.
-  * Adapted my techniques to virtual reality (VR) with HTC Vive and Oculus Rift. Analyzed different input devices for in VR.
+  * Used Unity engine, C#, and GPU programming to develop [two techniques for positioning 3D objects](/publications/2016-10-15-Sliding).
+  * Adapted [object sliding to VR](/publications/2019-11-12-SlideVR) and compared [input devices for 3D positioning](/publications/2018-08-10-Input).
   * Conducted multiple user studies. Used Python, JMP, and SPSS to analyze the data.
-  * Presented my work with talks, demos, and posters at multiple academic conferences.
+  * Presented my work through [talks](/talks/), demos and posters at multiple academic conferences.
 
 * Aug 2018: Student Volunteer at ACM SIGGRAPH 2018
   * Worked 25 hours on various shifts. Helped attendees with a warm smile.
@@ -43,7 +43,7 @@ Work experience
   * Compared text entry performance of different input modes with user studies, with and without auto-correction.
 
 * Sep 2011 - Dec 2012: Research Assistant at Western University
-  * Used machine learning and computer vision algorithms to automatically detect and classify epilepsy lesions from digitized MRI images. Achieved 93% accuracy. Programmed with C++ and MATLAB.
+  * Used machine learning and computer vision algorithms to automatically detect and classify epilepsy lesions from digitized histology images. Achieved 93.3% accuracy. Programmed with C++ and MATLAB.
   * Classified different human actions from video sequences with machine learning methods using MATLAB.
 
 Teaching
@@ -57,7 +57,7 @@ Teaching
 
 Publications
 ------
-  <ul>{% for post in site.publications %}
+  <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
 
@@ -67,6 +67,8 @@ Patents
 
 Talks
 ------
+[View talk locations on the map](/talkmap.html)
+
   <ul>{% for post in site.talks reversed %}
     {% include archive-single-talk-cv.html %}
   {% endfor %}</ul>

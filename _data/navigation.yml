@@ -6,11 +6,11 @@ main:
   - title: "Patents"
     url: /patents/
 
-  - title: "Talks"
-    url: /talks/
-
   - title: "Teaching"
     url: /teaching/
+
+  - title: "Talks"
+    url: /talks/
 
   # - title: "Portfolio"
   #   url: /portfolio/

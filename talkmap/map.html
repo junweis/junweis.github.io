@@ -13,9 +13,9 @@
         <link rel="stylesheet" href="leaflet_dist/MarkerCluster.css" />
         <link rel="stylesheet" href="leaflet_dist/MarkerCluster.Default.css" />
         <script src="leaflet_dist/leaflet.markercluster-src.js"></script>
-        <script src="org-locations.js"></script>
+        <script src="org-locations.js?v=2"></script>
 
-    <style>body { margin: 0; } #map { width: 100%; height: 100vh; box-sizing: border-box; }</style>
+    <style>body { margin: 0; } .talk-popup { font: 14px/1.5 system-ui, sans-serif; } .talk-popup a { display: block; margin-top: 4px; font-weight: 600; color: #16647a; } #map { width: 100%; height: 100vh; box-sizing: border-box; }</style>
     </head>
     <body>
 
@@ -34,7 +34,15 @@
                 var a = addressPoints[i];
                 var title = a[0];
                 var marker = L.marker(new L.LatLng(a[1], a[2]), { title: title });
-                marker.bindPopup(a[3] ? title + '<br><a target="_top" href="' + a[3] + '">' + a[4] + '</a>' : title);
+                var popup = document.createElement('div');
+                popup.className = 'talk-popup';
+                popup.textContent = title + ' · ' + a[4];
+                var link = document.createElement('a');
+                link.target = '_top';
+                link.href = a[3];
+                link.textContent = a[5];
+                popup.appendChild(link);
+                marker.bindPopup(popup);
                 markers.addLayer(marker);
             }
             map.addLayer(markers);
