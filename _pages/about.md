@@ -24,6 +24,6 @@ I taught [Human-Machine Communication](/teaching/2025-uoft-cct202) at the Univer
 
 ## Background
 
-I was born in Tianjin, China. I studied Intelligence Science and Technology at Peking University and earned my master’s in Computer Science at Western University, where I worked on medical image classification. I completed my Ph.D. at Simon Fraser University’s School of Interactive Arts and Technology under the supervision of Dr. Wolfgang Stuerzlinger.
+I was born in Tianjin, China. I studied Intelligence Science and Technology at Peking University and earned my master’s in Computer Science at Western University, where I worked on medical image classification. I completed my Ph.D. at Simon Fraser University’s School of Interactive Arts and Technology under the supervision of Dr. [Wolfgang Stuerzlinger](https://vvise.iat.sfu.ca/people/wolfgang-stuerzlinger).
 
 [Full CV](/cv/) · [Talks](/talks/) · [Teaching](/teaching/)
