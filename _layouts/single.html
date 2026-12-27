@@ -46,7 +46,7 @@ layout: default
         
              
         {% if page.citation and page.paperurl %}
-          <p>Recommended citation: {{ page.citation }} <a href="{{ page.paperurl | replace: 'http://junweis.github.io', 'https://junweis.github.io' }}">{% if page.collection == 'patents' %}Google Patents{% elsif page.paperurl contains '.pdf' %}PDF{% else %}Thesis{% endif %}</a></p>
+          <p>Recommended citation: {{ page.citation }} <a href="{{ page.paperurl | replace: 'http://junweis.github.io', 'https://junweis.github.io' }}">{% if page.collection == 'patents' %}Google Patents{% elsif page.paperurl contains '.pdf' %}PDF{% else %}Thesis{% endif %}</a>{% include publication-index.html paper=page %}</p>
         {% elsif page.citation %}
           <p>Recommended citation: {{ page.citation }} </p>
         {% endif %}

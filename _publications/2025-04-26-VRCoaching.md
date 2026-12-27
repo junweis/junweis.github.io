@@ -1,4 +1,5 @@
 ---
+dblp_key: "conf/chi/SundayAL0WNBM25"
 title: "The Importance of Performance Feedback in Virtual Reality (VR) Training: A Table Tennis Coach Perspective"
 collection: "publications"
 permalink: "/publications/2025-04-26-VRCoaching"

@@ -1,4 +1,6 @@
 ---
+dblp_key: "conf/graphicsinterface/0001S19"
+ei_source: series
 title: "Selecting and Sliding Hidden Objects in 3D Desktop Environments"
 collection: publications
 permalink: /publications/2019-05-28-Transparency

@@ -1,4 +1,5 @@
 ---
+dblp_key: "conf/graphicsinterface/ShimonNSXZ26"
 title: "Exploring Above-neck Unimanual Swipe Gestures for Off-Device Earable Interaction"
 collection: "publications"
 permalink: "/publications/2026-06-06-EarableSwipes"

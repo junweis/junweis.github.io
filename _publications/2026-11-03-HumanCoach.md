@@ -1,4 +1,6 @@
 ---
+dblp_key: "conf/eurovr/SundayALSWNBM26"
+ei_source: series
 title: "Understanding the Role of a Human Coach in Virtual Reality Table Tennis Training"
 collection: publications
 permalink: /publications/2026-11-03-HumanCoach

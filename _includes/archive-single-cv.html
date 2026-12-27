@@ -36,6 +36,6 @@
       <p class="page__meta"><i class="fa fa-clock-o" aria-hidden="true"></i> {% include read-time.html %}</p>
     {% endif %}
     {% if post.collection == 'patents' %}{% include patent-meta.html record=post %}{% endif %}
-    {% if post.venue%}<p class="archive__item-excerpt" itemprop="description">{{ post.citation }}{% if post.collection == 'publications' and post.paperurl %} <a href="{{ post.paperurl | replace: 'http://junweis.github.io', 'https://junweis.github.io' }}">{% if post.paperurl contains '.pdf' %}PDF{% else %}Thesis{% endif %}</a>{% endif %}</p> {% endif %}
+    {% if post.venue%}<p class="archive__item-excerpt" itemprop="description">{{ post.citation }}{% if post.collection == 'publications' and post.paperurl %} <a href="{{ post.paperurl | replace: 'http://junweis.github.io', 'https://junweis.github.io' }}">{% if post.paperurl contains '.pdf' %}PDF{% else %}Thesis{% endif %}</a>{% endif %}{% include publication-index.html paper=post %}</p> {% endif %}
  </article>
 </li>

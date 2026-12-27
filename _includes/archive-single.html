@@ -55,7 +55,7 @@
     {% endif %}
     
     {% if post.citation and post.paperurl %}
-      <p>Recommended citation: {{ post.citation }} <a href="{{ post.paperurl | replace: 'http://junweis.github.io', 'https://junweis.github.io' }}">{% if post.collection == 'patents' %}Google Patents{% elsif post.paperurl contains '.pdf' %}PDF{% else %}Thesis{% endif %}</a></p>
+      <p>Recommended citation: {{ post.citation }} <a href="{{ post.paperurl | replace: 'http://junweis.github.io', 'https://junweis.github.io' }}">{% if post.collection == 'patents' %}Google Patents{% elsif post.paperurl contains '.pdf' %}PDF{% else %}Thesis{% endif %}</a>{% include publication-index.html paper=post %}</p>
     {% elsif post.citation %}
       <p>Recommended citation: {{ post.citation }} </p>
     {% elsif post.paperurl %}
