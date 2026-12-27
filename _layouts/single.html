@@ -51,6 +51,7 @@ layout: default
           <p>Recommended citation: {{ page.citation }} </p>
         {% endif %}
     
+          {% if page.bibtex %}{% include bibtex.html paper=page %}{% endif %}
         </header>
       {% endunless %}
 

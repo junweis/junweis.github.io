@@ -1,4 +1,13 @@
 ---
+topics: ["Computer vision"]
+bibtex: |-
+  @mastersthesis{Sun2012UWOThesis,
+    author = {Sun, Junwei},
+    title = {{Automatic Classification of Epilepsy Lesions}},
+    year = {2012},
+    school = {Western University},
+    url = {https://ir.lib.uwo.ca/etd/1037}
+  }
 title: "Automatic Classification of Epilepsy Lesions"
 collection: publications
 permalink: /publications/2012-12-21-UWOThesis

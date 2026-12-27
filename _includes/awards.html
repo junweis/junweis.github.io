@@ -1,0 +1,7 @@
+<ul class="academic-log awards">
+{% for award in site.data.awards %}
+{% if award.selected or include.full %}
+<li><span>{{ award.years }}</span><div><strong>{{ award.name }}</strong><br>{{ award.issuer }}</div></li>
+{% endif %}
+{% endfor %}
+</ul>

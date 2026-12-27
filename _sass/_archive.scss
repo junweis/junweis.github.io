@@ -325,3 +325,103 @@
   #china-patents h3 { margin-bottom: 0; }
   #china-patents article p { margin: 0.55rem 0 0; }
 }
+
+/* Academic overview and publication controls */
+.research-totals {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  background: #f0f6f7;
+  margin: 1.5rem 0;
+  border-block: 1px solid #bed4d9;
+  a {
+    padding: 1rem 0.65rem;
+    text-align: center;
+    line-height: 1.35;
+    font-size: 0.95rem;
+    text-decoration: none;
+    color: #294954;
+    &:hover { background: #dfeef1; }
+  }
+  strong {
+    display: block;
+    color: $link-color;
+    font-size: 1.8rem;
+    line-height: 1.2;
+    margin-bottom: 0.35rem;
+    font-variant-numeric: tabular-nums;
+  }
+  @media (min-width: 52em) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.page__content .academic-log, .archive .academic-log {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  li {
+    display: grid;
+    grid-template-columns: 6rem 1fr;
+    gap: 0.65rem;
+    padding: 0.8rem 0;
+    margin: 0;
+    border-bottom: 1px solid #d8e4e7;
+    @media (max-width: 35em) { grid-template-columns: 1fr; gap: 0.25rem; }
+  }
+  span { color: #48636d; font-variant-numeric: tabular-nums; font-weight: 600; }
+  a { text-decoration: none; color: #254e5d; }
+  a:hover { text-decoration: underline; }
+}
+.older-news, .bib-panel { margin: 0.8rem 0 0; }
+.older-news summary, .bib-panel summary, .archive details summary {
+  cursor: pointer;
+  color: $link-color;
+  font-weight: 600;
+  display: list-item;
+}
+#paper-tools:not([hidden]) {
+  margin: 1.2rem 0 0.5rem;
+  padding: 1rem;
+  background: #f0f6f7;
+  border-top: 2px solid #568493;
+  display: grid;
+  gap: 0.7rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  .paper-query, .paper-summary { grid-column: 1 / -1; }
+  label { margin: 0; color: #294954; font-size: 1rem; font-weight: 600; }
+  select, input {
+    display: block;
+    width: 100%;
+    font: inherit;
+    font-weight: 400;
+    color: #203e49;
+    height: 2.7rem;
+    padding: 0.4rem;
+    margin: 0.25rem 0 0;
+    border: 1px solid #93adb4;
+    border-radius: 4px;
+    background: white;
+  }
+  .paper-summary { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; }
+  @media (max-width: 40em) { label:last-of-type { grid-column: 1 / -1; } }
+  @media (min-width: 40em) { grid-template-columns: 1.35fr 0.85fr 1.2fr; }
+}
+#paper-tools button, .copy-bib {
+  background: $link-color;
+  color: white;
+  border: 0;
+  padding: 0.55rem 0.85rem;
+  border-radius: 4px;
+  font: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+  &:hover { background: $link-color-hover; }
+}
+.bib-panel pre {
+  background: #f3f6f7;
+  color: #1e3540;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 0.9rem;
+  font-size: 0.9rem;
+  code { color: inherit; background: none; padding: 0; white-space: inherit; }
+}
+[data-paper][hidden], #paper-tools[hidden], .copy-bib[hidden] { display: none; }

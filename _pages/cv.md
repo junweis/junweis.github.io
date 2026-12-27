@@ -46,6 +46,10 @@ Work experience
   * Used machine learning and computer vision algorithms to automatically detect and classify epilepsy lesions from digitized histology images. Achieved 93.3% accuracy. Programmed with C++ and MATLAB.
   * Classified different human actions from video sequences with machine learning methods using MATLAB.
 
+<h2 id="awards">Awards and honors</h2>
+
+{% include awards.html full=true %}
+
 Teaching
 ------
 <ul class="cv-records">

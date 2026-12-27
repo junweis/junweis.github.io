@@ -1,4 +1,13 @@
 ---
+topics: ["3D interaction"]
+bibtex: |-
+  @phdthesis{Sun2019SFUThesis,
+    author = {Sun, Junwei},
+    title = {{Object Sliding and Beyond: Investigating Object Manipulation in 3D User Interfaces}},
+    year = {2019},
+    school = {Simon Fraser University},
+    url = {https://summit.sfu.ca/item/19803}
+  }
 title: "Object Sliding and Beyond: Investigating Object Manipulation in 3D User Interfaces"
 collection: publications
 permalink: /publications/2019-09-23-SFUThesis

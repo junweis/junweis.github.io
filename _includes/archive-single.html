@@ -12,7 +12,7 @@
   {% assign title = post.title %}
 {% endif %}
 
-<div class="{{ include.type | default: "list" }}__item">
+<div class="{{ include.type | default: "list" }}__item"{% if post.collection == 'publications' %} data-paper="true" data-year="{{ post.date | date: '%Y' }}" data-venue="{{ post.venue | escape }}" data-topics="{{ post.topics | join: '|' | escape }}"{% endif %}>
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
     {% if include.type == "grid" and teaser %}
       <div class="archive__item-teaser">
@@ -62,5 +62,6 @@
       <p>Download <a href=" {{ post.paperurl }} "><u>here</u></a></p>
     {% endif %}
 
+    {% if post.bibtex %}{% include bibtex.html paper=post %}{% endif %}
   </article>
 </div>
