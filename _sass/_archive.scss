@@ -59,7 +59,6 @@
 
 .archive__item-excerpt {
   margin-top: 0;
-  font-size: $type-size-6;
 
   & + p {
     text-indent: 0;
@@ -244,34 +243,47 @@
   }
 }
 
-/* Match equivalent content across archives, CV entries and detail pages. */
+/* Use the same scale for archive entries, the CV and detail pages. */
 .archive, .page {
   .page__title {
-    font-size: 1.563rem;
-    line-height: 1.2;
+    font-size: 1.5rem;
+    line-height: 1.25;
   }
 
-  .archive__item-title, #china-patents h4 {
+  .archive__item-title, .page__content h2 {
     font-family: $header-font-family;
-    font-size: 1.125rem;
+    font-size: 1.25rem;
+    font-weight: 700;
     line-height: 1.35;
   }
 
-  .archive__item-excerpt, .archive__item-excerpt p {
+  .archive__item-excerpt, .page__meta, .entry-meta, .page__date, .page__share-title {
     font-size: 1rem;
+    line-height: 1.5;
   }
 
-  .archive__item .page__meta, .entry-meta, .page__date, #china-patents p {
-    font-size: 0.9375rem;
-    line-height: 1.5;
+  .archive__item .page__meta, .entry-meta, .page__date, #china-patents article p {
     margin: 0.4rem 0 0.75rem;
   }
 
-  .archive__item, .page__content, .page__inner-wrap > header {
+  .archive__item, #china-patents, .page__content, .page__inner-wrap > header {
     overflow-wrap: anywhere;
   }
 }
 
-.archive #china-patents h3 {
-  font-size: 1.25rem;
+.archive {
+  > h2, #china-patents h2, #china-patents h3 {
+    font-size: 1.25rem;
+    line-height: 1.35;
+  }
+
+  > h2, #china-patents h2 {
+    margin-top: 1.6rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid $border-color;
+  }
+
+  h2.archive__item-title, h3.archive__item-title, h4.archive__item-title {
+    margin: 1.25rem 0 0.4rem;
+  }
 }

@@ -10,13 +10,13 @@ redirect_from:
 {% include base_path %}
 
 Education
-======
+------
 * **Ph.D. in Human-Computer Interaction**, Simon Fraser University, 2019
 * **M.Sc. in Computer Science**, Western University, 2012 (machine learning and computer vision)
 * **B.Sc. in Intelligence Science and Technology**, Peking University, 2011
 
 Work experience
-======
+------
 * **Associate Research Fellow**, Ningbo Institute of Digital Twin, Eastern Institute of Technology · Jan 2026 – Present
   * Lead research on wearable devices that recognize objects and detect actions in first-person video for industrial assembly.
   * Led two successful research proposals on trustworthy digital twins for cities and immersive tools for creating 3D scenes.
@@ -47,7 +47,7 @@ Work experience
   * Classified different human actions from video sequences with machine learning methods using MATLAB.
 
 Teaching
-======
+------
 <ul>
 {% for course in site.teaching reversed %}
 <li><strong class="archive__item-title"><a href="{{ base_path }}{{ course.url }}">{{ course.title }}</a></strong> · <span class="entry-meta">{{ course.period | default: course.date | escape }}</span><br>
@@ -56,17 +56,17 @@ Teaching
 </ul>
 
 Publications
-======
+------
   <ul>{% for post in site.publications %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
 
 Patents
-======
+------
 {% include patent-list.html cv=true %}
 
 Talks
-======
+------
   <ul>{% for post in site.talks reversed %}
     {% include archive-single-talk-cv.html %}
   {% endfor %}</ul>
