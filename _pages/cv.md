@@ -53,10 +53,20 @@ Work experience
 
 ## Academic service
 
-I have reviewed submissions for the following conferences.
+**International Program Committee member** — International Conference on Extended Reality (ICXR).
 
-* **Human-computer interaction and design** — CHI (including Late-Breaking Work), UIST, CSCW, DIS and Creativity & Cognition (C&C).
-* **Virtual reality, spatial interaction and graphics** — IEEE VR, ISMAR, VRST, SUI and Graphics Interface (GI).
+### Peer review
+
+<ul class="academic-log">
+<li><span>2026</span><div>CHI, IEEE VR</div></li>
+<li><span>2025</span><div>CHI (Papers and Late-Breaking Work), Creativity &amp; Cognition (Posters and Technical Demonstrations), ISMAR, SUI, UIST</div></li>
+<li><span>2022</span><div>DIS, IEEE VR</div></li>
+<li><span>2021</span><div>CSCW, IEEE VR, VRST</div></li>
+<li><span>2020</span><div>CHI (Late-Breaking Work), VRST (Posters and Demos)</div></li>
+<li><span>2017</span><div>Graphics Interface (HCI)</div></li>
+<li><span>2016</span><div>VRST</div></li>
+</ul>
+
 
 Teaching
 ------
