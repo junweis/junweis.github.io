@@ -449,9 +449,9 @@
   #paper-tools:not([hidden]) { grid-template-columns: minmax(0, 1fr); }
   .paper-preview { margin-left: 0.6rem; }
 }
-@media screen and (prefers-color-scheme: dark) {
-  html { color-scheme: dark; }
-  html, body, .masthead, .greedy-nav, .greedy-nav .hidden-links,
+@mixin dark-content() {
+  color-scheme: dark;
+  &, body, .masthead, .greedy-nav, .greedy-nav .hidden-links,
   .author__urls, .page__footer, .sidebar { background: #142027; color: #e1ebee; }
   body {
     h1, h2, h3, h4, .page__meta, .archive__item-excerpt, .page__content .academic-log span, .archive .academic-log span,
@@ -478,7 +478,10 @@
     .archive .cv-records > li + li, .archive #china-patents article + article,
     .archive #work-experience + ul > li + li { border-color: #425964; }
   }
+
 }
+@media screen { html[data-theme="dark"] { @include dark-content(); } }
+@media screen and (prefers-color-scheme: dark) { html:not([data-theme]) { @include dark-content(); } }
 
 /* Keep navigation usable before scripts load or when scripts are blocked. */
 .no-js .greedy-nav {
@@ -492,16 +495,115 @@
 body .btn--inverse { color: #344e5b !important; }
 body .btn--inverse:hover, body .btn--twitter { background: #16627d; color: white !important; }
 body .btn--twitter:hover { background: #10445a; }
-@media screen and (prefers-color-scheme: light) {
+@mixin light-controls() {
   body .pagination--pager.disabled, body .pagination--pager, body .page__footer-copyright, body .page__meta,
   body .archive__subtitle, body .toc a { color: #415966; }
+
 }
-@media screen and (prefers-color-scheme: dark) {
+@media screen { html[data-theme="light"] { @include light-controls(); } }
+@media screen and (prefers-color-scheme: light) { html:not([data-theme]) { @include light-controls(); } }
+@mixin dark-controls() {
   body .btn--inverse { background: #21343e; color: #e1ebee !important; }
   body .notice, body code.highlighter-rouge, body .toc, body .toc a {
     background: #21343e;
     color: #e1ebee;
   }
   body .archive__subtitle, body .pagination--pager.disabled { color: #bacbd2; }
+
 }
+@media screen { html[data-theme="dark"] { @include dark-controls(); } }
+@media screen and (prefers-color-scheme: dark) { html:not([data-theme]) { @include dark-controls(); } }
 body .toc .nav__title { background: #345866; color: white; }
+
+/* Shared visual identity */
+html {
+  --accent: #116878;
+  --ink: #15384b;
+  --line: #c9dce0;
+  --wash: #eef7f6;
+}
+@mixin night-palette() {
+  --accent: #72e0d5;
+  --ink: #eff9fb;
+  --line: #3c5662;
+  --wash: #203641;
+}
+html[data-theme="dark"] { @include night-palette(); }
+@media (prefers-color-scheme: dark) { html:not([data-theme]) { @include night-palette(); } }
+.masthead { border-top: 4px solid var(--accent); }
+.masthead__menu { display: flex; align-items: center; gap: .65rem; }
+.masthead .greedy-nav {
+  flex: 1 1 auto; min-width: 0;
+  .masthead__menu-item--lg { padding-right: .5rem; }
+  a { margin: 0 .75rem; }
+  a[aria-current="page"] { box-shadow: inset 0 -3px var(--accent); }
+  button { border-radius: 8px; background: #116878; min-height: 40px; }
+  button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .hidden-links { border-radius: 12px; }
+}
+#theme-select {
+  flex: 0 0 6.3rem; width: 6.3rem; min-width: 0; height: 42px; margin: 0;
+  border: 1px solid var(--line); border-radius: 22px; padding: 0 .45rem;
+  color: var(--ink); background-color: var(--wash); font: 600 16px system-ui,sans-serif;
+  cursor: pointer;
+}
+.no-js #theme-select { display: none; }
+@media (min-width: 48em) {
+  .greedy-nav .masthead__menu-item--lg a:after {
+    content: ""; display: inline-block; vertical-align: middle; width: 1.8rem; height: 1.8rem;
+    margin-left: .55rem; background: url('/images/junwei.svg') center/contain no-repeat;
+  }
+}
+@media (max-width: 25em) {
+  .masthead__inner-wrap { padding: .7rem .55rem; }
+  .masthead .greedy-nav .masthead__menu-item--lg { padding: 0; }
+  .masthead .greedy-nav .masthead__menu-item--lg a { margin: 0; }
+}
+#main .page__title, #main .archive > h1 {
+  color: var(--ink); letter-spacing: -.025em; line-height: 1.15;
+  font-size: clamp(1.7rem, 3.4vw, 2.45rem);
+}
+.profile-kicker {
+  color: var(--accent); font-size: .82rem; font-weight: 700; letter-spacing: .09em;
+  text-transform: uppercase; margin: .75rem 0 1.2rem;
+}
+.profile-kicker + p { font-size: 1.09rem; line-height: 1.68; }
+.page__content .research-totals {
+  border: 1px solid var(--line); border-radius: 16px; overflow: hidden;
+  a { box-shadow: inset 0 0 0 .5px var(--line); }
+}
+.page__content > h2, .career h2, .archive > h2 {
+  color: var(--ink); letter-spacing: -.015em; border-color: var(--line);
+}
+.author__avatar img { box-shadow: 0 0 0 3px var(--line); }
+.archive .paper-preview img { border-radius: 10px; }
+.career {
+  margin-block: 2.2rem;
+  details { position: relative; margin-left: .45rem; border-left: 2px solid var(--line); padding-left: 1.15rem; }
+  details:last-child { border-color: transparent; }
+  summary {
+    list-style: none; display: grid; grid-template-columns: 8rem 1fr auto;
+    align-items: center; padding: .85rem .45rem; cursor: pointer;
+    border-radius: 9px; color: var(--ink); line-height: 1.45;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary:before {
+    content: ""; position: absolute; left: -7px; top: 1.25rem;
+    width: 12px; height: 12px; border-radius: 50%; background: var(--accent);
+  }
+  details:first-of-type summary:before { background: #e89b22; box-shadow: 0 0 0 4px var(--wash); }
+  summary:after { content: "+"; color: var(--accent); font-weight: bold; padding-left: .5rem; }
+  details[open] summary:after { content: "−"; }
+  summary:hover, summary:focus-visible, details[open] summary { background: var(--wash); }
+  span { color: var(--accent); font-size: .88rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+  details p { margin: 0; padding: .65rem .5rem 1rem; line-height: 1.6; }
+  @media (max-width: 38em) {
+    summary { grid-template-columns: 1fr auto; }
+    strong { grid-column: 1; }
+    summary:after { grid-column: 2; grid-row: 1 / 3; }
+  }
+}
+@media print {
+  #theme-select { display: none; }
+  .career details > p { display: block; }
+}

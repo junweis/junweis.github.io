@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "About Me"
+title: "Junwei Sun 孙军渭"
 excerpt: #"About me"
 author_profile: true
 redirect_from:
@@ -8,7 +8,9 @@ redirect_from:
   - /about.html
 ---
 
-I’m Junwei Sun (孙军渭), an Associate Research Fellow at the [Ningbo Institute of Digital Twin (IDT)](https://idt.eitech.edu.cn/), [Eastern Institute of Technology (EIT)](https://www.eitech.edu.cn/). I study how people and intelligent systems understand and respond to each other. My work spans human-computer interaction, virtual reality, wearable computing and digital twins.
+<div class="profile-kicker">Human–Computer Interaction</div>
+
+I’m an Associate Research Fellow at the [Ningbo Institute of Digital Twin (IDT)](https://idt.eitech.edu.cn/), [Eastern Institute of Technology (EIT)](https://www.eitech.edu.cn/). I study how people and intelligent systems understand and respond to each other. My work spans human-computer interaction, virtual reality, wearable computing and digital twins.
 
 {% include home-highlights.html %}
 
@@ -35,6 +37,8 @@ I taught [Human-Machine Communication](/teaching/2025-uoft-cct202) at the Univer
 {% include awards.html %}
 
 [All awards and honors](/cv/#awards)
+
+{% include timeline.html %}
 
 ## Background
 

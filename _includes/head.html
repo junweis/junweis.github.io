@@ -1,6 +1,30 @@
 {% include base_path %}
 
 <meta charset="utf-8">
+<script>
+(function () {
+  var system = window.matchMedia('(prefers-color-scheme: dark)');
+  var mode = 'system';
+  try { mode = localStorage.getItem('junwei-theme') || mode; } catch (e) {}
+  if (!['light','dark','system'].includes(mode)) mode = 'system';
+  function render() {
+    document.documentElement.dataset.theme = mode === 'system' ? (system.matches ? 'dark' : 'light') : mode;
+  }
+  render();
+  if (system.addEventListener) system.addEventListener('change', render);
+  else system.addListener(render);
+  document.addEventListener('DOMContentLoaded', function () {
+    var picker = document.getElementById('theme-select');
+    if (!picker) return;
+    picker.value = mode;
+    picker.onchange = function () {
+      mode = picker.value;
+      render();
+      try { localStorage.setItem('junwei-theme', mode); } catch (e) {}
+    };
+  });
+})();
+</script>
 
 {% include seo.html %}
 
