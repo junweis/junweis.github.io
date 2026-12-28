@@ -10,13 +10,15 @@ redirect_from:
 
 <div class="profile-kicker">Human–Computer Interaction</div>
 
-I’m an Associate Research Fellow at the [Ningbo Institute of Digital Twin (IDT)](https://idt.eitech.edu.cn/), [Eastern Institute of Technology (EIT)](https://www.eitech.edu.cn/). I study how people and intelligent systems understand and respond to each other. My work spans human-computer interaction, virtual reality, wearable computing and digital twins.
+I’m an Associate Research Fellow at the [Ningbo Institute of Digital Twin (IDT)](https://idt.eitech.edu.cn/), [Eastern Institute of Technology (EIT)](https://www.eitech.edu.cn/). I study how people interact with intelligent systems, from guiding a model as it generates a 3D scene to practicing a physical skill in virtual reality.
 
 {% include home-highlights.html %}
 
 ## Research
 
-At the institute, I work with industrial partners on wearable devices for assembly lines. We use video from the wearer’s perspective to recognize tools and parts and identify the actions involved in assembly. I also work on immersive tools for creating 3D scenes and on trustworthy digital twins of cities.
+My current research focuses on [interaction techniques for generating and editing 3D scenes](/research/#scene-generation). As part of a municipal key laboratory project, I study how people can guide a generative model and refine the scene it creates.
+
+I also work on trustworthy digital twins of cities. With industrial partners, I study how wearable devices can recognize tools, parts and assembly actions from first-person video.
 
 [Explore my research and industry projects →](/research/)
 
@@ -24,7 +26,7 @@ At the institute, I work with industrial partners on wearable devices for assemb
 
 * **3D interaction.** [Extended VR Sliding](/publications/2019-11-12-SlideVR) helps people place virtual objects precisely by sliding them along surfaces.
 * **Pen and touch input.** [PenShaft](/publications/2021-05-27-PenShaft) turns the side of a battery-free stylus into an input device for touchscreens.
-* **Learning in VR.** In our [table tennis studies](/publications/2026-11-03-HumanCoach), we examined how coaching and practice help beginners transfer skills between virtual and physical play.
+* **Learning in VR.** In our [table tennis studies](/publications/2026-11-03-HumanCoach), we examined how coaches guide beginners in VR and how skills transfer between virtual and physical play.
 
 ## Industry and teaching
 

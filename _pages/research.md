@@ -5,11 +5,17 @@ permalink: /research/
 author_profile: true
 ---
 
-How can a computer tell what someone intends to do from a hand movement, a pen stroke or a glance at a workbench? I build prototypes and run studies to find out which signals help people control devices and learn new skills.
+I study how people create, manipulate and learn from virtual environments. I design interaction techniques and evaluate them through prototypes and user studies.
 
-## First-person video and digital twins
+<h2 id="scene-generation">Generating and editing 3D scenes</h2>
 
-On an assembly line, recognizing a tool is only part of the problem. A wearable system also needs to recognize what the worker is doing with it. At [IDT](https://idt.eitech.edu.cn/), I work with industrial partners to identify tools, parts and assembly actions in video captured from the worker’s perspective. My other projects explore how people create 3D scenes in immersive environments and how to build trustworthy digital twins of cities.
+Imagine asking a model to move a table closer to a window. Should the chairs move with it? How can you tell the model which parts of the room to leave alone?
+
+These questions motivate my work on a municipal key laboratory project at the [Ningbo Institute of Digital Twin](https://idt.eitech.edu.cn/). I study interaction techniques that help people guide a generative model as it creates a 3D scene and specify what to change when editing it.
+
+## Digital twins and wearable sensing
+
+I also study how to make digital twins of cities trustworthy. In a separate collaboration with industrial partners, I work on wearable systems for assembly lines. We use first-person video to identify tools and parts and recognize what workers do with them.
 
 ## From a pen to a wearable
 
@@ -23,7 +29,7 @@ Table tennis gives us a way to study how movement skills transfer between physic
 
 <h2 id="industry">Industry projects at Huawei</h2>
 
-**Lingxi pointing remote.** I led a five-person team of hardware engineers, human factors researchers and software developers. We took a prototype for pointing at targets on a large display through to production. [Related patent on remote control and annotation](/patents/2024-09-19-Devices)
+**Lingxi pointing remote.** I led a five-person team of hardware engineers, human factors researchers and software developers. We developed the remote from an early prototype into a commercial product for large displays. [Related patent on remote control and annotation](/patents/2024-09-19-Devices)
 
 **Touchscreen sensing.** I built Android prototypes that used capacitive sensing to detect objects on a tablet. I also led a project using deep learning to classify touchscreen input.
 

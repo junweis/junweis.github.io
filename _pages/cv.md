@@ -18,8 +18,9 @@ Education
 Work experience
 ------
 * **Associate Research Fellow**, Ningbo Institute of Digital Twin, Eastern Institute of Technology · Jan 2026 – Present
+  * Study how people guide generative models to [create and edit 3D scenes](/research/#scene-generation) as part of a municipal key laboratory project.
   * Lead research on wearable devices that recognize objects and detect actions in first-person video for industrial assembly.
-  * Led two successful research proposals on trustworthy digital twins for cities and immersive tools for creating 3D scenes.
+  * Led the development of two successful proposals on trustworthy digital twins for cities and immersive tools for creating 3D scenes.
 
 * **Sessional Instructor**, University of Toronto · Sep–Dec 2025
   * Taught [CCT 202 – Human-Machine Communication]({{ base_path }}/teaching/2025-uoft-cct202), covering perception, communication theory, ethics and privacy in AI and extended reality.
@@ -31,20 +32,20 @@ Work experience
   * Collaborated with university researchers on interaction techniques for virtual reality and wearable devices. Designed user studies and co-authored papers published at CHI and UbiComp.
 
 * **Research Assistant**, VVISE Lab, Simon Fraser University · Sep 2014 – Sep 2019
-  * Used Unity engine, C#, and GPU programming to develop [two techniques for positioning 3D objects](/publications/2016-10-15-Sliding).
+  * Used Unity, C#, and GPU programming to develop [two techniques for positioning 3D objects](/publications/2016-10-15-Sliding).
   * Adapted [object sliding to VR](/publications/2019-11-12-SlideVR) and compared [input devices for 3D positioning](/publications/2018-08-10-Input).
-  * Conducted multiple user studies. Used Python, JMP, and SPSS to analyze the data.
+  * Conducted user studies and analyzed the results in Python, JMP and SPSS.
   * Presented my work through [talks](/talks/), demos and posters at multiple academic conferences.
 
 * **Student Volunteer**, ACM SIGGRAPH 2018 · Aug 2018
-  * Worked 25 hours on various shifts. Helped attendees with a warm smile.
+  * Assisted conference attendees during 25 hours of volunteer shifts.
 
 * **Research Assistant**, York University · Sep 2013 – Aug 2014
   * Implemented an efficient 3D manipulation technique.
-  * Compared text entry performance of different input modes with user studies, with and without auto-correction.
+  * Compared text entry across input methods with and without autocorrection.
 
 * **Research Assistant**, Western University · Sep 2011 – Dec 2012
-  * Used machine learning and computer vision algorithms to automatically detect and classify epilepsy lesions from digitized histology images. Achieved 93.3% accuracy. Programmed with C++ and MATLAB.
+  * Developed a classifier in C++ and MATLAB to identify epilepsy lesions in digitized histology images. It achieved 93.3% accuracy on the study dataset.
   * Classified different human actions from video sequences with machine learning methods using MATLAB.
 
 <h2 id="awards">Awards and honors</h2>
