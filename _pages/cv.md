@@ -30,20 +30,20 @@ Work experience
   * Mentored two master’s interns on three projects in 3D manipulation and pen input, from project planning to publication.
   * Collaborated with university researchers on interaction techniques for virtual reality and wearable devices. Designed user studies and co-authored papers published at CHI and UbiComp.
 
-* Sep 2014 - Sep 2019: Research Assistant at VVISE Lab, Simon Fraser University
+* **Research Assistant**, VVISE Lab, Simon Fraser University · Sep 2014 – Sep 2019
   * Used Unity engine, C#, and GPU programming to develop [two techniques for positioning 3D objects](/publications/2016-10-15-Sliding).
   * Adapted [object sliding to VR](/publications/2019-11-12-SlideVR) and compared [input devices for 3D positioning](/publications/2018-08-10-Input).
   * Conducted multiple user studies. Used Python, JMP, and SPSS to analyze the data.
   * Presented my work through [talks](/talks/), demos and posters at multiple academic conferences.
 
-* Aug 2018: Student Volunteer at ACM SIGGRAPH 2018
+* **Student Volunteer**, ACM SIGGRAPH 2018 · Aug 2018
   * Worked 25 hours on various shifts. Helped attendees with a warm smile.
 
-* Sep 2013 - Aug 2014: Research Assistant at York University
+* **Research Assistant**, York University · Sep 2013 – Aug 2014
   * Implemented an efficient 3D manipulation technique.
   * Compared text entry performance of different input modes with user studies, with and without auto-correction.
 
-* Sep 2011 - Dec 2012: Research Assistant at Western University
+* **Research Assistant**, Western University · Sep 2011 – Dec 2012
   * Used machine learning and computer vision algorithms to automatically detect and classify epilepsy lesions from digitized histology images. Achieved 93.3% accuracy. Programmed with C++ and MATLAB.
   * Classified different human actions from video sequences with machine learning methods using MATLAB.
 
