@@ -12,7 +12,7 @@ redirect_from:
 Education
 ------
 * **[Ph.D. in Human-Computer Interaction](/publications/2019-09-23-SFUThesis)**, Simon Fraser University, 2019
-* **[M.Sc. in Computer Science](/publications/2012-12-21-UWOThesis)**, Western University, 2012 (machine learning and computer vision)
+* **[M.Sc. in Computer Science](/publications/2012-12-21-UWOThesis)**, Western University, 2012 (machine learning and computer vision, supervised by Dr. Olga Veksler)
 * **B.Sc. in Intelligence Science and Technology**, Peking University, 2011
 
 Work experience
@@ -25,8 +25,9 @@ Work experience
   * Taught [CCT 202 – Human-Machine Communication]({{ base_path }}/teaching/2025-uoft-cct202), covering perception, communication theory, ethics and privacy in AI and extended reality.
 
 * **Research Scientist**, Huawei HMI Lab · Oct 2019 – Apr 2025
-  * Led a five-person team that developed a [pointing remote for large displays](/patents/2024-09-19-Devices), from early prototypes through production.
-  * Led research on touchscreen input classification using deep learning.
+  * Led a five-person team that developed the [Huawei Lingxi pointing remote](/patents/2024-09-19-Devices), from early prototypes through production.
+  * Led a touchscreen input classification project using Python and TensorFlow.
+  * Mentored two master’s interns on three projects in 3D manipulation and pen input, from project planning to publication.
   * Collaborated with university researchers on interaction techniques for virtual reality and wearable devices. Designed user studies and co-authored papers published at CHI and UbiComp.
 
 * Sep 2014 - Sep 2019: Research Assistant at VVISE Lab, Simon Fraser University

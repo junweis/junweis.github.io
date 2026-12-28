@@ -16,6 +16,8 @@ I’m Junwei Sun (孙军渭), an Associate Research Fellow at the [Ningbo Instit
 
 At the institute, I work with industrial partners on wearable devices for assembly lines. We use video from the wearer’s perspective to recognize tools and parts and identify the actions involved in assembly. I also work on immersive tools for creating 3D scenes and on trustworthy digital twins of cities.
 
+[Explore my research and industry projects →](/research/)
+
 ### Selected work
 
 * **3D interaction.** [Extended VR Sliding](/publications/2019-11-12-SlideVR) helps people place virtual objects precisely by sliding them along surfaces.
@@ -24,7 +26,7 @@ At the institute, I work with industrial partners on wearable devices for assemb
 
 ## Industry and teaching
 
-Before moving to Ningbo, I was a research scientist at Huawei’s HMI Lab in Toronto. I led a five-person team that took a pointing remote for large displays from prototype to production. My [patents](/patents/) also cover touch input, wearable devices and interaction across multiple screens.
+Before moving to Ningbo, I was a research scientist at Huawei’s HMI Lab in Toronto. I led a five-person team that took the [Huawei Lingxi pointing remote](/research/#industry) from prototype to production. My [patents](/patents/) also cover touch input, wearable devices and interaction across multiple screens.
 
 I taught [Human-Machine Communication](/teaching/2025-uoft-cct202) at the University of Toronto and [Multimedia Programming for Art and Design](/teaching/2017-sfu-instructor) at Simon Fraser University. In the programming course, I used live coding and game projects to introduce design students to Java.
 
