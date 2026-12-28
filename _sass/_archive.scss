@@ -435,21 +435,70 @@
   img { display: block; border: 1px solid #bacbd0; border-radius: 4px; }
   &:hover img, &:focus img { border-color: $link-color; }
 }
+@media (max-width: 48em) {
+  .page, .archive, .author__urls, .bib-panel pre { overflow-wrap: anywhere; }
+  .archive .paper-summary { flex-wrap: wrap; }
+  .archive summary, .page__content summary { padding-block: 0.55rem; }
+  .archive .copy-bib, #paper-tools button { min-height: 44px; }
+  #paper-tools:not([hidden]) input, #paper-tools:not([hidden]) select { min-width: 0; font-size: 16px; }
+}
+@media (max-width: 24em) {
+  #paper-tools:not([hidden]) { grid-template-columns: minmax(0, 1fr); }
+  .paper-preview { margin-left: 0.6rem; }
+}
 @media screen and (prefers-color-scheme: dark) {
   html { color-scheme: dark; }
   html, body, .masthead, .greedy-nav, .greedy-nav .hidden-links,
   .author__urls, .page__footer, .sidebar { background: #142027; color: #e1ebee; }
   body {
-    h1, h2, h3, h4, .page__meta, .archive__item-excerpt, .academic-log span,
-    .author__bio, .page__footer-copyright, #paper-tools label { color: #dce8ec; }
-    a, a:visited, .greedy-nav a, .academic-log a, .research-totals strong,
+    h1, h2, h3, h4, .page__meta, .archive__item-excerpt, .page__content .academic-log span, .archive .academic-log span,
+    .author__bio, .page__footer-copyright, #paper-tools:not([hidden]) label { color: #dce8ec; }
+    a, a:visited, .greedy-nav a, .page__content .academic-log a, .archive .academic-log a, .research-totals strong,
     .archive details summary, .older-news summary, .bib-panel summary { color: #86d9eb; }
     a:hover, a:focus, .greedy-nav a:hover { color: #fff; }
-    .research-totals a, #paper-tools, #paper-tools input, #paper-tools select,
+    .research-totals a, #paper-tools:not([hidden]), #paper-tools:not([hidden]) input, #paper-tools:not([hidden]) select,
     .bib-panel pre, .page__content code, table th, table td {
       background: #21343e; color: #e1ebee; border-color: #49636e;
     }
     .research-totals a:hover { background: #304b58; }
     .masthead, .page__footer, .archive .list__item, h2 { border-color: #425964; }
   }
+
+  body {
+    .page__content .academic-log, .archive .academic-log {
+      li { border-color: #425964; }
+      a:hover, a:focus { color: white; }
+    }
+    .research-totals { background: #21343e; border-color: #49636e; }
+    .greedy-nav .hidden-links a:hover { color: white; background: #304b58; }
+    #paper-tools:not([hidden]) input::placeholder { color: #c1d3db; opacity: 1; }
+    .archive .cv-records > li + li, .archive #china-patents article + article,
+    .archive #work-experience + ul > li + li { border-color: #425964; }
+  }
 }
+
+/* Keep navigation usable before scripts load or when scripts are blocked. */
+.no-js .greedy-nav {
+  button { display: none; }
+  .visible-links { display: flex; flex-wrap: wrap; }
+  .visible-links li a { margin: 0 0.7rem 0 0; }
+}
+@media (max-width: 40em) {
+  .pagination .pagination--pager { padding: 0.85rem 0.4rem; }
+}
+body .btn--inverse { color: #344e5b !important; }
+body .btn--inverse:hover, body .btn--twitter { background: #16627d; color: white !important; }
+body .btn--twitter:hover { background: #10445a; }
+@media screen and (prefers-color-scheme: light) {
+  body .pagination--pager.disabled, body .pagination--pager, body .page__footer-copyright, body .page__meta,
+  body .archive__subtitle, body .toc a { color: #415966; }
+}
+@media screen and (prefers-color-scheme: dark) {
+  body .btn--inverse { background: #21343e; color: #e1ebee !important; }
+  body .notice, body code.highlighter-rouge, body .toc, body .toc a {
+    background: #21343e;
+    color: #e1ebee;
+  }
+  body .archive__subtitle, body .pagination--pager.disabled { color: #bacbd2; }
+}
+body .toc .nav__title { background: #345866; color: white; }

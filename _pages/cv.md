@@ -53,7 +53,7 @@ Work experience
 
 ## Academic service
 
-**International Program Committee member** — International Conference on Extended Reality (ICXR).
+**Technical Program Committee member** — [International Conference on Extended Reality (ICXR 2025)](https://icxr.net/2025/index.html).
 
 ### Peer review
 
