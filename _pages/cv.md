@@ -51,6 +51,13 @@ Work experience
 
 {% include awards.html full=true %}
 
+## Academic service
+
+I have reviewed submissions for the following conferences.
+
+* **Human-computer interaction and design** — CHI (including Late-Breaking Work), UIST, CSCW, DIS and Creativity & Cognition (C&C).
+* **Virtual reality, spatial interaction and graphics** — IEEE VR, ISMAR, VRST, SUI and Graphics Interface (GI).
+
 Teaching
 ------
 <ul class="cv-records">

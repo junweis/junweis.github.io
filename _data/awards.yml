@@ -16,7 +16,9 @@
   name: Travel and Minor Research Award
   issuer: School of Interactive Arts and Technology, Simon Fraser University
 - years: "2016"
-  name: Best Demo Award
+  name: Best Demonstration Award
+  url: https://sigmr.vrsj.org/SUI2016/award.html
+  work: SHIFT-Sliding and DEPTH-POP for 3D Positioning
   issuer: ACM Symposium on Spatial User Interaction
   selected: true
 - years: "2010"

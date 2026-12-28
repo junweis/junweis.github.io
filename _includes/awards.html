@@ -1,7 +1,7 @@
 <ul class="academic-log awards">
 {% for award in site.data.awards %}
 {% if award.selected or include.full %}
-<li><span>{{ award.years }}</span><div><strong>{{ award.name }}</strong><br>{{ award.issuer }}</div></li>
+<li><span>{{ award.years }}</span><div><strong>{% if award.url %}<a href="{{ award.url }}">{{ award.name }}</a>{% else %}{{ award.name }}{% endif %}</strong><br>{{ award.issuer }}{% if award.work %}<br><em>{{ award.work }}</em>{% endif %}</div></li>
 {% endif %}
 {% endfor %}
 </ul>
