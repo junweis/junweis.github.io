@@ -26,8 +26,13 @@
       </div>
     {% endif %}
 
-    {% if post.collection == 'publications' and post.paperurl contains '/files/' %}
-      <a class="paper-preview" href="{{ post.paperurl }}" aria-label="Open PDF of {{ post.title | escape }}"><img loading="lazy" alt="" src="/images/papers/{{ post.paperurl | split: '/' | last | replace: '.pdf', '.jpg' }}"></a>
+    {% if post.collection == 'publications' and post.paperurl %}
+      {% assign preview_key = site.data.share_cards[post.url] %}
+      {% if preview_key %}
+        <a class="paper-preview" href="{{ post.paperurl }}" aria-label="Read {{ post.title | escape }}"><img loading="lazy" width="1200" height="630" alt="" src="/images/share/{{ preview_key }}.jpg"></a>
+      {% elsif post.paperurl contains '/files/' %}
+        <a class="paper-preview" href="{{ post.paperurl }}" aria-label="Open PDF of {{ post.title | escape }}"><img loading="lazy" alt="" src="/images/papers/{{ post.paperurl | split: '/' | last | replace: '.pdf', '.jpg' }}"></a>
+      {% endif %}
     {% endif %}
     <h2 class="archive__item-title" itemprop="headline">
       {% if post.link %}

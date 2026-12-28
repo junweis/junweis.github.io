@@ -1,0 +1,31 @@
+{% if page.collection == 'publications' %}
+<meta name="citation_title" content="{{ page.title | strip_html | escape_once }}">
+{% assign ref_lines = page.bibtex | newline_to_br | split: '<br />' %}
+{% for ref_line in ref_lines %}
+  {% assign pair = ref_line | strip | split: ' = {' %}
+  {% assign field = pair | first %}
+  {% assign value = pair | last | split: '}' | first %}
+  {% case field %}
+  {% when 'author' %}
+    {% assign authors = value | split: ' and ' %}
+    {% for person in authors %}
+<meta name="citation_author" content="{{ person | strip | escape_once }}">
+    {% endfor %}
+  {% when 'journal' %}
+<meta name="citation_journal_title" content="{{ value | escape_once }}">
+  {% when 'school' %}
+<meta name="citation_dissertation_institution" content="{{ value | escape_once }}">
+  {% when 'pages' %}
+    {% assign range = value | split: '--' %}
+<meta name="citation_firstpage" content="{{ range | first | escape }}">
+<meta name="citation_lastpage" content="{{ range | last | escape }}">
+  {% endcase %}
+{% endfor %}
+{% unless page.bibtex contains 'journal = {' or page.bibtex contains 'school = {' %}
+<meta name="citation_conference_title" content="{{ page.venue | escape_once }}">
+{% endunless %}
+<meta name="citation_publication_date" content="{{ page.date | date: '%Y/%m/%d' }}">
+{% if page.doi %}<meta name="citation_doi" content="{{ page.doi | escape }}">{% endif %}
+{% assign ending = page.paperurl | split: '?' | first | slice: -4, 4 %}
+{% if ending == '.pdf' %}<meta name="citation_pdf_url" content="{{ page.paperurl | absolute_url | escape }}">{% endif %}
+{% endif %}

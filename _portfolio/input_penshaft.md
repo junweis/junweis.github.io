@@ -2,6 +2,7 @@
 title: "Pen Shaft as Input Device for Touchscreens"
 excerpt: "Augmenting the Shaft of a Capacitive Pen with Interactive Capabilities<br/><img src='/images/penshaft.jpg' width='480'>"
 collection: portfolio
+layout: single
 ---
 
 By applying conductive materials in a specific pattern on the pen’s shaft, we can detect when it is laid on a capacitive touchscreen. This enables on-pen interactions, such as button clicks or swiping, and whole-shaft interactions, such as rotating and dragging the stylus. We validate a device’s capability to detect these six interactions with all but two interactions achieving a success rate above 95%.
