@@ -6,7 +6,6 @@ permalink: /zh/cv/
 author_profile: true
 ---
 
-{% include download-cv.html %}
 
 ## 教育背景
 
