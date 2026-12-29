@@ -6,19 +6,4 @@
 <a href="/teaching/"><strong>{{ courses }}</strong>Courses taught as instructor</a>
 </div>
 
-<h2 id="news">News</h2>
-<ul class="academic-log">
-{% for item in site.data.news limit:5 %}
-<li><span>{{ item.date }}</span><a href="{{ item.url }}">{{ item.text }}</a></li>
-{% endfor %}
-</ul>
-{% if site.data.news.size > 5 %}
-<details class="older-news">
-<summary>Earlier news</summary>
-<ul class="academic-log">
-{% for item in site.data.news offset:5 %}
-<li><span>{{ item.date }}</span><a href="{{ item.url }}">{{ item.text }}</a></li>
-{% endfor %}
-</ul>
-</details>
-{% endif %}
+{% include news.html %}

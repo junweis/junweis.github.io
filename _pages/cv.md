@@ -12,7 +12,7 @@ redirect_from:
 
 Education
 ------
-* **[Ph.D. in Human-Computer Interaction](/publications/2019-09-23-SFUThesis)**, Simon Fraser University, 2019
+* **[Ph.D. in Human-Computer Interaction](/publications/2019-09-23-SFUThesis)**, Simon Fraser University, 2019 (supervised by [Dr. Wolfgang Stuerzlinger](https://vvise.iat.sfu.ca/people/wolfgang-stuerzlinger))
 * **[M.Sc. in Computer Science](/publications/2012-12-21-UWOThesis)**, Western University, 2012 (machine learning and computer vision, supervised by Dr. Olga Veksler)
 * **B.Sc. in Intelligence Science and Technology**, Peking University, 2011
 
@@ -55,19 +55,11 @@ Work experience
 
 ## Academic service
 
-**Technical Program Committee member** — [International Conference on Extended Reality (ICXR 2025)](https://icxr.net/2025/index.html).
+**Technical Program Committee member** — [International Conference on Extended Reality (ICXR 2025)](https://icxr.net/2025/committeePC.html).
 
 ### Peer review
 
-<ul class="academic-log">
-<li><span>2026</span><div>CHI, IEEE VR</div></li>
-<li><span>2025</span><div>CHI (Papers and Late-Breaking Work), Creativity &amp; Cognition (Posters and Technical Demonstrations), ISMAR, SUI, UIST</div></li>
-<li><span>2022</span><div>DIS, IEEE VR</div></li>
-<li><span>2021</span><div>CSCW, IEEE VR, VRST</div></li>
-<li><span>2020</span><div>CHI (Late-Breaking Work), VRST (Posters and Demos)</div></li>
-<li><span>2017</span><div>Graphics Interface (HCI)</div></li>
-<li><span>2016</span><div>VRST</div></li>
-</ul>
+{% include review-years.html %}
 
 
 Teaching

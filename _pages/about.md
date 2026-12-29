@@ -30,7 +30,7 @@ I also work on trustworthy digital twins of cities. With industrial partners, I 
 
 ## Industry and teaching
 
-Before moving to Ningbo, I was a research scientist at Huawei’s HMI Lab in Toronto. I led a five-person team that took the [Huawei Lingxi pointing remote](/research/#industry) from prototype to production. My [patents](/patents/) also cover touch input, wearable devices and interaction across multiple screens.
+Before moving to Ningbo, I was a research scientist at Huawei’s HMI Lab in Toronto. I led a five-person team that took the [Huawei Lingxi pointing remote](/research/#industry) from prototype to production. I also mentored two master’s interns working on 3D manipulation and pen input. My [patents](/patents/) also cover touch input, wearable devices and interaction across multiple screens.
 
 I taught [Human-Machine Communication](/teaching/2025-uoft-cct202) at the University of Toronto and [Multimedia Programming for Art and Design](/teaching/2017-sfu-instructor) at Simon Fraser University. In the programming course, I used live coding and game projects to introduce design students to Java.
 
@@ -46,4 +46,4 @@ I taught [Human-Machine Communication](/teaching/2025-uoft-cct202) at the Univer
 
 I was born in Tianjin, China. I studied Intelligence Science and Technology at [Peking University](https://english.pku.edu.cn/) and earned my master’s in [Computer Science at Western University](https://www.csd.uwo.ca/), where I worked on medical image classification. I completed my Ph.D. at Simon Fraser University’s [School of Interactive Arts and Technology](https://www.sfu.ca/siat.html) under the supervision of Dr. [Wolfgang Stuerzlinger](https://vvise.iat.sfu.ca/people/wolfgang-stuerzlinger).
 
-[Full CV](/cv/) · [Talks](/talks/) · [Teaching](/teaching/)
+[Full CV](/cv/) · [Talk map](/talkmap.html) · [Talks](/talks/) · [Teaching](/teaching/)
