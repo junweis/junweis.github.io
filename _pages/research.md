@@ -25,6 +25,10 @@ I also study how to make digital twins of cities trustworthy. In a separate coll
 
 ## 3D interaction
 
+[Solar-Casting](/publications/2021-08-30-Solar) helps users select objects hidden behind other objects in VR.
+
+{% include research-figure.html file="solar.jpg" w="2238" h="409" paper="/publications/2021-08-30-Solar" source="Solar-Casting · INTERACT 2021" caption="Swipe up on the phone to expand the sphere. Objects inside it and in view become translucent, revealing the red target." %}
+
 [Extended VR Sliding](/publications/2019-11-12-SlideVR) lets users slide an object along a surface, lift it away from that surface and position it in midair.
 
 {% include sliding.html %}

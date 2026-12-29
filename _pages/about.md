@@ -28,6 +28,10 @@ I also work on trustworthy digital twins of cities. With industrial partners, I 
 
 {% include sliding.html %}
 
+[Solar-Casting](/publications/2021-08-30-Solar) helps users select objects hidden behind other objects in VR.
+
+{% include research-figure.html file="solar.jpg" w="2238" h="409" paper="/publications/2021-08-30-Solar" source="Solar-Casting · INTERACT 2021" caption="Swipe up on the phone to expand the sphere. Objects inside it and in view become translucent, revealing the red target." %}
+
 **Pen and touch input.** [PenShaft](/publications/2021-05-27-PenShaft) turns the side of a battery-free stylus into an input device for touchscreens.
 
 **Learning in VR.** In our [table tennis studies](/publications/2026-11-03-HumanCoach), we examined how coaches guide beginners in VR and how skills transfer between virtual and physical play.

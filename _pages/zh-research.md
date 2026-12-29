@@ -26,6 +26,10 @@ author_profile: true
 
 ## 三维交互
 
+[Solar-Casting](/publications/2021-08-30-Solar) 帮助用户在 VR 中选中被遮挡的物体。
+
+{% include research-figure.html file="solar.jpg" w="2238" h="409" paper="/publications/2021-08-30-Solar" source="Solar-Casting · INTERACT 2021" caption="在手机屏幕上向上滑动，扩大球形区域。区域内进入视野的遮挡物变为半透明，露出红色目标。" %}
+
 [Extended VR Sliding](/publications/2019-11-12-SlideVR) 让用户沿场景表面滑动物体，再将它抬起，移动到空中的目标位置。
 
 {% include sliding.html %}

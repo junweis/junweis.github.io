@@ -54,8 +54,8 @@ end
 def expand(s)
   s.gsub(/{% include ([\w-]+\.html).*?%}/) { |tag| tag + File.read("_includes/#{$1}") }
 end
-{'/'=>['news.html','sliding.html','career'], '/cv/'=>['download-cv.html','review-years.html','site.teaching reversed','site.publications reversed','patent-list.html','site.talks reversed'],
- '/research/'=>['id="scene-generation"','file="pen.jpg"','sliding.html','file="tennis.png"','id="industry"'],
+{'/'=>['news.html','sliding.html','file="solar.jpg"','career'], '/cv/'=>['download-cv.html','review-years.html','site.teaching reversed','site.publications reversed','patent-list.html','site.talks reversed'],
+ '/research/'=>['id="scene-generation"','file="pen.jpg"','file="solar.jpg"','sliding.html','file="tennis.png"','id="industry"'],
  '/talks/'=>['talkmap.html','site.talks reversed'], '/talkmap.html'=>['/talkmap/map.html'],
  '/publications/'=>['id="paper-tools"','site.publications reversed'], '/patents/'=>['patent-tools.html','patent-list.html'],
  '/teaching/'=>['site.teaching reversed','assistant-courses.html']}.each do |path,marks|
@@ -66,7 +66,7 @@ end
   end
 end
 (1..3).each { |i| check.call(File.size?("images/sliding-#{i}.jpg"), "Missing Sliding frame #{i}") }
-%w[pen.jpg tennis.png].each { |f| check.call(File.size?("images/research-#{f}"), "Missing research image #{f}") }
+%w[pen.jpg solar.jpg tennis.png].each { |f| check.call(File.size?("images/research-#{f}"), "Missing research image #{f}") }
 %w[ZH EN].each do |lang|
   f = "files/Junwei-Sun-CV-#{lang}.pdf"
   check.call(File.size?(f) && File.read('_includes/download-cv.html').include?(f), "Missing CV #{lang}")
