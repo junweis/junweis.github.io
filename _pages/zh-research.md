@@ -20,13 +20,13 @@ author_profile: true
 
 ## 三维交互
 
-[Solar-Casting](/publications/2021-08-30-Solar) 帮助用户在 VR 中选中被遮挡的物体。
-
-{% include research-figure.html file="solar.jpg" w="2238" h="409" paper="/publications/2021-08-30-Solar" source="Solar-Casting · INTERACT 2021" caption="在手机屏幕上向上滑动，扩大球形区域。区域内进入视野的遮挡物变为半透明，露出红色目标。" %}
-
 [SHIFT-Sliding 和 DEPTH-POP](/publications/2016-10-15-Sliding) 让用户用鼠标将物体抬离表面，并把它放到三维场景中不同深度的位置。我们随后将沿表面滑动的操作扩展到了[虚拟现实](/publications/2019-11-12-SlideVR)。
 
 {% include research-figure.html file="sliding.jpg" w="2144" h="612" paper="/publications/2016-10-15-Sliding" source="SUI 2016 · 图 1" caption="左图和中图展示 SHIFT-Sliding 如何改变滑动平面。右图中，用户保持光标不动，滚动鼠标滚轮，用 DEPTH-POP 在四个位置之间移动方块。" %}
+
+[Solar-Casting](/publications/2021-08-30-Solar) 帮助用户在 VR 中选中被遮挡的物体。
+
+{% include research-figure.html file="solar.jpg" w="2238" h="409" paper="/publications/2021-08-30-Solar" source="Solar-Casting · INTERACT 2021" caption="在手机屏幕上向上滑动，扩大球形区域。区域内进入视野的遮挡物变为半透明，露出红色目标。" %}
 
 ## 虚拟现实中的技能学习
 

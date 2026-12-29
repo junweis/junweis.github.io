@@ -19,13 +19,13 @@ I also study how to make digital twins of cities trustworthy. In a separate coll
 
 ## 3D interaction
 
-[Solar-Casting](/publications/2021-08-30-Solar) helps users select objects hidden behind other objects in VR.
-
-{% include research-figure.html file="solar.jpg" w="2238" h="409" paper="/publications/2021-08-30-Solar" source="Solar-Casting · INTERACT 2021" caption="Swipe up on the phone to expand the sphere. Objects inside it and in view become translucent, revealing the red target." %}
-
 [SHIFT-Sliding and DEPTH-POP](/publications/2016-10-15-Sliding) let people use a mouse to lift objects off surfaces and place them at different depths in a 3D scene. We later extended surface sliding to [virtual reality](/publications/2019-11-12-SlideVR).
 
 {% include research-figure.html file="sliding.jpg" w="2144" h="612" paper="/publications/2016-10-15-Sliding" source="SUI 2016 · Fig. 1" caption="Left and center, SHIFT-Sliding changes the sliding plane. Right, DEPTH-POP moves the cube between four positions with the mouse wheel while the cursor stays still." %}
+
+[Solar-Casting](/publications/2021-08-30-Solar) helps users select objects hidden behind other objects in VR.
+
+{% include research-figure.html file="solar.jpg" w="2238" h="409" paper="/publications/2021-08-30-Solar" source="Solar-Casting · INTERACT 2021" caption="Swipe up on the phone to expand the sphere. Objects inside it and in view become translucent, revealing the red target." %}
 
 ## Learning physical skills in VR
 
