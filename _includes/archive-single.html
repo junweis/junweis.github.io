@@ -49,7 +49,7 @@
         {% if post.collection == 'patents' %}
           {% include patent-meta.html record=post %}
         {% elsif post.collection == 'teaching' %}
-          <p class="entry-meta">{{ post.type }}, <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
+          <p class="entry-meta">{{ post.period }} · <i>{{ post.venue }}</i> </p>
         {% elsif post.collection == 'publications' %}
           <p class="entry-meta">{% if page.lang == 'zh-CN' %}发表于 {% else %}Published in {% endif %}<i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif post.date %}
@@ -64,6 +64,7 @@
     <p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}<strong><a href="{{ base_path }}{{ post.url }}" rel="permalink"> Read more</a></strong></p>
     {% endif %}
     
+    {% if post.assistant_courses %}{% include assistant-courses.html courses=post.assistant_courses %}{% endif %}
     {% if post.citation and post.paperurl %}
       <p>{% if page.lang == 'zh-CN' %}{% if post.collection == "patents" %}文献信息：{% else %}引用格式：{% endif %}{% else %}Recommended citation: {% endif %}{{ post.citation }} <a href="{{ post.paperurl | replace: 'http://junweis.github.io', 'https://junweis.github.io' }}">{% if post.collection == 'patents' %}Google Patents{% elsif post.paperurl contains '.pdf' %}PDF{% else %}Thesis{% endif %}</a>{% include publication-index.html paper=post %}</p>
     {% elsif post.citation %}
