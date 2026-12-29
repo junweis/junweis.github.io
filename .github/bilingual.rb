@@ -55,7 +55,7 @@ def expand(s)
   s.gsub(/{% include ([\w-]+\.html).*?%}/) { |tag| tag + File.read("_includes/#{$1}") }
 end
 {'/'=>['news.html','file="sliding.jpg"','file="solar.jpg"','file="pen.jpg"','file="ear.png"','file="tennis.png"','remote-figures.html','career'], '/cv/'=>['download-cv.html','review-years.html','site.teaching reversed','site.publications reversed','patent-list.html','site.talks reversed'],
- '/research/'=>['id="scene-generation"','file="pen.jpg"','file="ear.png"','file="solar.jpg"','file="sliding.jpg"','file="tennis.png"','id="industry"','remote-figures.html'],
+ '/research/'=>['id="scene-generation"','file="solar.jpg"','file="sliding.jpg"','file="tennis.png"','file="pen.jpg"','file="ear.png"','id="industry"','remote-figures.html'],
  '/talks/'=>['talkmap.html','site.talks reversed'], '/talkmap.html'=>['/talkmap/map.html'],
  '/publications/'=>['id="paper-tools"','site.publications reversed'], '/patents/'=>['patent-tools.html','patent-list.html'],
  '/teaching/'=>['site.teaching reversed','assistant-courses.html']}.each do |path,marks|

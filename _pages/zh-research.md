@@ -18,16 +18,6 @@ author_profile: true
 
 我在[宁波数字孪生（东方理工）研究院](https://idt.eitech.edu.cn/)研究城市数字孪生的可信性。在另一项与产业伙伴合作的研究中，我们使用工人佩戴的设备拍摄装配过程。除了识别画面里的工具和零件，还要判断工人正在进行哪一步操作。
 
-## 从触控笔到耳戴设备
-
-[PenShaft](/publications/2021-05-27-PenShaft) 让触摸屏既能识别笔尖，也能识别贴在屏幕上的笔杆。耳戴设备上的操作空间更小，我们因此研究人们偏好在[耳周哪些位置做单手滑动手势](/publications/2026-06-06-EarableSwipes)。
-
-{% include research-figure.html file="pen.jpg" w="1166" h="331" paper="/publications/2021-05-27-PenShaft" source="PenShaft · AH 2021" caption="笔杆上的导电条让触摸屏感知笔杆。改变笔的倾角，接触点也随之变化。" %}
-
-同一个轻触动作，能否通过改变位置来触发不同指令？我们研究了用户如何[在耳周不同区域做手势](/publications/2024-03-06-Earable)，无需直接触碰耳机。
-
-{% include research-figure.html file="ear.png" w="3000" h="1000" paper="/publications/2024-03-06-Earable" source="IMWUT 2024 · 图 1a" caption="从左到右，同样的轻触动作分别落在颧骨、太阳穴和下颌。" %}
-
 ## 三维交互
 
 [Solar-Casting](/publications/2021-08-30-Solar) 帮助用户在 VR 中选中被遮挡的物体。
@@ -43,6 +33,16 @@ author_profile: true
 我也通过乒乓球研究[现实训练如何影响虚拟比赛表现](/publications/2024-10-21-Pinging)，以及[教练如何在虚拟环境中指导初学者](/publications/2026-11-03-HumanCoach)。
 
 {% include research-figure.html file="tennis.png" w="1238" h="608" paper="/publications/2024-10-21-Pinging" source="Pinging Between Worlds · ISMAR 2024" caption="实体球桌（A）、佩戴头显的参与者（B）和参与者看到的虚拟球场（C）。" %}
+
+## 从触控笔到耳戴设备
+
+[PenShaft](/publications/2021-05-27-PenShaft) 让触摸屏既能识别笔尖，也能识别贴在屏幕上的笔杆。耳戴设备上的操作空间更小，我们因此研究人们偏好在[耳周哪些位置做单手滑动手势](/publications/2026-06-06-EarableSwipes)。
+
+{% include research-figure.html file="pen.jpg" w="1166" h="331" paper="/publications/2021-05-27-PenShaft" source="PenShaft · AH 2021" caption="笔杆上的导电条让触摸屏感知笔杆。改变笔的倾角，接触点也随之变化。" %}
+
+同一个轻触动作，能否通过改变位置来触发不同指令？我们研究了用户如何[在耳周不同区域做手势](/publications/2024-03-06-Earable)，无需直接触碰耳机。
+
+{% include research-figure.html file="ear.png" w="3000" h="1000" paper="/publications/2024-03-06-Earable" source="IMWUT 2024 · 图 1a" caption="从左到右，同样的轻触动作分别落在颧骨、太阳穴和下颌。" %}
 
 <h2 id="industry">华为产业研发</h2>
 
