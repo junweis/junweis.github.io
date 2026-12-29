@@ -34,7 +34,11 @@ I also work on trustworthy digital twins of cities. With industrial partners, I 
 
 **Pen and touch input.** [PenShaft](/publications/2021-05-27-PenShaft) turns the side of a battery-free stylus into an input device for touchscreens.
 
-**Learning in VR.** In our [table tennis studies](/publications/2026-11-03-HumanCoach), we examined how coaches guide beginners in VR and how skills transfer between virtual and physical play.
+{% include research-figure.html file="pen.jpg" w="1166" h="331" paper="/publications/2021-05-27-PenShaft" source="PenShaft · AH 2021" caption="Conductive strips let the touchscreen detect the pen shaft. Changing the angle changes the points of contact." %}
+
+**Learning in VR.** In our [table tennis studies](/publications/2026-11-03-HumanCoach), we examined how coaches guide beginners in VR and [how physical practice affects performance in VR](/publications/2024-10-21-Pinging).
+
+{% include research-figure.html file="tennis.png" w="1238" h="608" paper="/publications/2024-10-21-Pinging" source="Pinging Between Worlds · ISMAR 2024" caption="The physical table (A), a player wearing a VR headset (B) and the virtual court seen by the player (C)." %}
 
 ## Industry and teaching
 

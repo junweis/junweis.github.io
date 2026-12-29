@@ -54,7 +54,7 @@ end
 def expand(s)
   s.gsub(/{% include ([\w-]+\.html).*?%}/) { |tag| tag + File.read("_includes/#{$1}") }
 end
-{'/'=>['news.html','sliding.html','file="solar.jpg"','career'], '/cv/'=>['download-cv.html','review-years.html','site.teaching reversed','site.publications reversed','patent-list.html','site.talks reversed'],
+{'/'=>['news.html','sliding.html','file="solar.jpg"','file="pen.jpg"','file="tennis.png"','career'], '/cv/'=>['download-cv.html','review-years.html','site.teaching reversed','site.publications reversed','patent-list.html','site.talks reversed'],
  '/research/'=>['id="scene-generation"','file="pen.jpg"','file="solar.jpg"','sliding.html','file="tennis.png"','id="industry"'],
  '/talks/'=>['talkmap.html','site.talks reversed'], '/talkmap.html'=>['/talkmap/map.html'],
  '/publications/'=>['id="paper-tools"','site.publications reversed'], '/patents/'=>['patent-tools.html','patent-list.html'],

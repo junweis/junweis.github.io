@@ -40,7 +40,11 @@ description: "孙军渭，宁波数字孪生（东方理工）研究院副研究
 
 **笔式与触控交互**　[PenShaft](/publications/2021-05-27-PenShaft) 让用户用无源触控笔的笔杆操作触摸屏。
 
-**虚拟现实中的技能学习**　我们研究[教练如何指导初学者在 VR 中练习乒乓球](/publications/2026-11-03-HumanCoach)，以及训练效果如何在虚拟和现实环境之间迁移。
+{% include research-figure.html file="pen.jpg" w="1166" h="331" paper="/publications/2021-05-27-PenShaft" source="PenShaft · AH 2021" caption="笔杆上的导电条让触摸屏感知笔杆。改变笔的倾角，接触点也随之变化。" %}
+
+**虚拟现实中的技能学习**　我们研究[教练如何指导初学者在 VR 中练习乒乓球](/publications/2026-11-03-HumanCoach)，以及[现实训练如何影响虚拟比赛表现](/publications/2024-10-21-Pinging)。
+
+{% include research-figure.html file="tennis.png" w="1238" h="608" paper="/publications/2024-10-21-Pinging" source="Pinging Between Worlds · ISMAR 2024" caption="实体球桌（A）、佩戴头显的参与者（B）和参与者看到的虚拟球场（C）。" %}
 
 [研究项目](/zh/research/) · [论文与学位论文](/zh/publications/) · [专利检索](/zh/patents/)
 
