@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-<div class="profile-kicker">Human–Computer Interaction</div>
+<div class="profile-kicker">Human–Computer Interaction · <a href="/zh/" lang="zh-CN">中文主页</a></div>
 
 I’m an Associate Research Fellow at the [Ningbo Institute of Digital Twin (IDT)](https://idt.eitech.edu.cn/), [Eastern Institute of Technology (EIT)](https://www.eitech.edu.cn/). I study how people interact with intelligent systems, from guiding a model as it generates a 3D scene to practicing a physical skill in virtual reality.
 

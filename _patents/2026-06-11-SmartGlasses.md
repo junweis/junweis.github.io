@@ -1,6 +1,7 @@
 ---
 title: "Systems, Apparatuses, Methods, and Non-Transitory Computer-Readable Storage Media for Smart Glasses with Biometric Authentication and Task Completion"
 collection: patents
+patent_topics: "wear"
 patent_kind: application
 patent_number: WO2026117915A1
 permalink: /patents/2026-06-11-SmartGlasses

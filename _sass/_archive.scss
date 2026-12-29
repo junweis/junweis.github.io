@@ -607,3 +607,26 @@ html[data-theme="dark"] { @include night-palette(); }
   #theme-select { display: none; }
   .career details > p { display: block; }
 }
+
+#patent-tools:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: .8rem 1rem;
+  padding: 1rem;
+  border-radius: 14px;
+  background: var(--wash);
+  border: 1px solid var(--line);
+  label, output { margin: 0; color: var(--ink); font-size: .92rem; }
+  input, select {
+    display: block; width: 100%; min-width: 0; height: 2.8rem; margin: .4rem 0 0;
+    font: 400 16px system-ui,sans-serif; color: var(--ink); background: var(--wash);
+    border: 1px solid var(--accent); border-radius: 7px; padding: 0 .45rem;
+  }
+  button { justify-self: end; background: #116878; color: white; border: 0; border-radius: 7px; cursor: pointer; min-height: 44px; padding: 0 1rem; }
+  output { align-self: center; }
+  @media (max-width: 42em) { grid-template-columns: minmax(0,1fr); button { width: 100%; } }
+}
+#patent-tools[hidden], [data-group][hidden], [data-patent][hidden], #china-patents[hidden] { display: none; }
+html[lang="zh-CN"] .page__content { line-height: 1.85; }
+html[lang="zh-CN"] .career summary { line-height: 1.65; }

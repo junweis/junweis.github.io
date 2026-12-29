@@ -39,7 +39,11 @@
   {% assign seo_author_twitter = seo_author_twitter | replace: "@", "" %}
 {% endif %}
 
-<meta property="og:locale" content="{{ site.locale | default: "en" }}">
+{% if page.url == '/' or page.lang == 'zh-CN' %}
+<link rel="alternate" hreflang="zh-CN" href="{{ '/zh/' | absolute_url }}">
+<link rel="alternate" hreflang="en" href="{{ '/' | absolute_url }}">
+{% endif %}
+<meta property="og:locale" content="{{ page.lang | default: site.locale | replace: "-", "_" }}">
 <meta property="og:site_name" content="{{ site.title }}">
 
 

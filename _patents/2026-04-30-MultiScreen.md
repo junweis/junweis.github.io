@@ -1,6 +1,7 @@
 ---
 title: "Method and System for Establishing Multi-Screen Collaboration Connection, Device, Storage Medium, and Chip"
 collection: patents
+patent_topics: "display"
 patent_kind: application
 patent_number: US20260122698A1
 permalink: /patents/2026-04-30-MultiScreen

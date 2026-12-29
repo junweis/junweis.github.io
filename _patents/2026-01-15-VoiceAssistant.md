@@ -1,6 +1,7 @@
 ---
 title: "Writing Implement for Voice Assistant Activation"
 collection: patents
+patent_topics: "voice touch"
 patent_kind: application
 patent_number: WO2026011583A1
 permalink: /patents/2026-01-15-VoiceAssistant

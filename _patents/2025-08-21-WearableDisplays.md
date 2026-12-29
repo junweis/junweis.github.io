@@ -1,6 +1,7 @@
 ---
 title: "Methods and Systems Supporting Multi-Display Interaction Using Wearable Device"
 collection: patents
+patent_topics: "display wear"
 patent_kind: application
 patent_number: US20250264935A1
 permalink: /patents/2025-08-21-WearableDisplays
