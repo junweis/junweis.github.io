@@ -7,13 +7,11 @@ author_profile: true
 
 I study how people create, manipulate and learn from virtual environments. I design interaction techniques and evaluate them through prototypes and user studies.
 
-<h2 id="scene-generation">Generating and editing 3D scenes</h2>
+<h2 id="scene-generation">Multimodal 3D model generation and immersive editing in VR</h2>
 
-Imagine asking a model to move a table closer to a window. Should the chairs move with it? How can you tell the model which parts of the room to leave alone?
+At the [Ningbo Institute of Digital Twin](https://idt.eitech.edu.cn/), I study how people combine different forms of input to generate 3D models and edit them in virtual reality. This work is part of a municipal key laboratory project.
 
-These questions motivate my work on a municipal key laboratory project at the [Ningbo Institute of Digital Twin](https://idt.eitech.edu.cn/). I study interaction techniques that help people guide a generative model as it creates a 3D scene and specify what to change when editing it.
-
-{% include scene-choice.html %}
+In VR, a user can describe a change aloud or reach out with virtual hands to move individual parts. For example, when editing an exploded view of an assembly, the user can pull components apart and adjust their spacing to show how they fit together.
 
 ## Digital twins and wearable sensing
 
@@ -25,9 +23,13 @@ I also study how to make digital twins of cities trustworthy. In a separate coll
 
 {% include research-figure.html file="pen.jpg" w="1166" h="331" paper="/publications/2021-05-27-PenShaft" source="PenShaft · AH 2021" caption="Conductive strips let the touchscreen detect the pen shaft. Changing the angle changes the points of contact." %}
 
-## Precision and practice in VR
+## 3D interaction
 
-When you put a virtual cup on a table, it can be hard to tell whether it is floating just above the surface. [Extended VR Sliding](/publications/2019-11-12-SlideVR) uses surfaces to guide placement.
+[Extended VR Sliding](/publications/2019-11-12-SlideVR) lets users slide an object along a surface, lift it away from that surface and position it in midair.
+
+{% include sliding.html %}
+
+## Learning physical skills in VR
 
 Table tennis gives us a way to study how movement skills transfer between physical and virtual settings. We studied [physical practice before a VR competition](/publications/2024-10-21-Pinging) and [the role of a human coach in VR training](/publications/2026-11-03-HumanCoach).
 

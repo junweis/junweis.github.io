@@ -39,17 +39,12 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
-/* Research figures and the scene-editing example */
-.scene-choice {
-  margin: 1.5em 0; padding: .8em; min-width: 0; border: 1px solid #849ba3; border-radius: 12px;
-  legend { color: inherit; font-weight: bold; padding: 0 .4em; width: auto; }
-  input { position: absolute; width: 1px; height: 1px; opacity: 0; }
-  label { display: inline-block; font-size: .85em; padding: .55em .7em; cursor: pointer; border: 1px solid #849ba3; border-radius: 6px; margin: 0 .2em .5em 0; color: inherit; }
-  input:focus-visible + label { outline: 3px solid #de9336; outline-offset: 2px; }
-  input:checked + label { color: white; background: #126466; border-color: #126466; }
-  svg { display: block; width: 100%; height: auto; margin: .4em 0; }
-  #room-single:checked ~ svg .room-table, #room-set:checked ~ svg .room-table, #room-set:checked ~ svg .room-seats { transform: translateX(305px); }
-  .room-note { font-size: .8em; }
+/* Research figures */
+.sliding-demo .sliding-frames {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .5em;
+  max-width: 570px;
 }
 .research-figure {
   display: block; margin: 1.5em 0; width: 100%;

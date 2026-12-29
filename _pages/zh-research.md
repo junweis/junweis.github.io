@@ -8,13 +8,11 @@ author_profile: true
 
 我研究人如何创建、操作和理解虚拟环境。我的工作通常从一个具体的交互问题出发，制作可以操作的原型，再通过用户实验比较不同设计。
 
-<h2 id="scene-generation">三维场景生成与编辑</h2>
+<h2 id="scene-generation">多模态三维模型生成与 VR 沉浸式编辑</h2>
 
-如果让生成式模型把餐桌移到窗边，椅子应该跟着移动吗？怎样告诉模型，房间里哪些东西不能变？
+在市重点实验室项目中，我研究如何让用户结合多种输入方式生成三维模型，并在虚拟现实中直接与模型交互，边观察边修改。
 
-这是我在市重点实验室项目中关注的问题。我研究用户如何在生成三维场景时表达空间关系，又如何在编辑时指定局部修改的范围，保留已经满意的部分。
-
-{% include scene-choice.html %}
+用户可以用语音描述想要的改动，也可以用虚拟手直接操作模型。比如，编辑装配模型的爆炸图时，用户可以用虚拟手拉开零部件，调整它们之间的距离，让装配关系更清晰。
 
 ## 城市数字孪生与第一视角感知
 
@@ -26,9 +24,15 @@ author_profile: true
 
 {% include research-figure.html file="pen.jpg" w="1166" h="331" paper="/publications/2021-05-27-PenShaft" source="PenShaft · AH 2021" caption="笔杆上的导电条让触摸屏感知笔杆。改变笔的倾角，接触点也随之变化。" %}
 
-## 虚拟现实中的精确操作与技能学习
+## 三维交互
 
-把虚拟杯子放到桌面时，人很难判断杯底是否还悬在空中。[扩展滑动技术](/publications/2019-11-12-SlideVR) 利用场景中的表面引导定位。我也通过乒乓球研究[现实训练如何影响虚拟比赛表现](/publications/2024-10-21-Pinging)，以及[教练如何在虚拟环境中指导初学者](/publications/2026-11-03-HumanCoach)。
+[Extended VR Sliding](/publications/2019-11-12-SlideVR) 让用户沿场景表面滑动物体，再将它抬起，移动到空中的目标位置。
+
+{% include sliding.html %}
+
+## 虚拟现实中的技能学习
+
+我也通过乒乓球研究[现实训练如何影响虚拟比赛表现](/publications/2024-10-21-Pinging)，以及[教练如何在虚拟环境中指导初学者](/publications/2026-11-03-HumanCoach)。
 
 {% include research-figure.html file="tennis.png" w="1238" h="608" paper="/publications/2024-10-21-Pinging" source="Pinging Between Worlds · ISMAR 2024" caption="实体球桌（A）、佩戴头显的参与者（B）和参与者看到的虚拟球场（C）。" %}
 

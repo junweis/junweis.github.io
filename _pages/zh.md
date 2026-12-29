@@ -5,12 +5,12 @@ permalink: /zh/
 lang: zh-CN
 author_profile: true
 share: false
-description: "孙军渭，宁波数字孪生（东方理工）研究院副研究员，研究三维场景生成与编辑中的人机交互、城市数字孪生、虚拟现实和可穿戴设备。"
+description: "孙军渭，宁波数字孪生（东方理工）研究院副研究员，研究多模态三维模型生成与沉浸式编辑、城市数字孪生、虚拟现实和可穿戴设备。"
 ---
 
 <div class="profile-kicker">人机交互 · <a href="/" lang="en">English</a></div>
 
-我是孙军渭，现任[宁波数字孪生](https://idt.eitech.edu.cn/)（[东方理工](https://www.eitech.edu.cn/)）研究院副研究员。我的研究关注人如何与智能系统交互，尤其是如何引导生成式模型创建和编辑三维场景。
+我是孙军渭，现任[宁波数字孪生](https://idt.eitech.edu.cn/)（[东方理工](https://www.eitech.edu.cn/)）研究院副研究员。我的研究关注人如何与智能系统交互，尤其是如何通过多模态输入生成三维模型，并在虚拟现实中与模型交互、编辑模型。
 
 {% include stats.html %}
 <div class="research-totals">
@@ -24,13 +24,19 @@ description: "孙军渭，宁波数字孪生（东方理工）研究院副研究
 
 ## 研究方向
 
-**三维场景生成与编辑**　如果把餐桌移到窗边，椅子要不要跟着移动？房间里哪些物体应当保持原样？在市重点实验室项目中，我研究如何让用户在生成和修改三维场景时，准确表达这些空间关系和约束。
+**[多模态三维模型生成与沉浸式编辑](/zh/research/#scene-generation)**　我在市重点实验室项目中研究如何让用户在 VR 中用语音修改模型，或用虚拟手调整零部件的位置，编辑模型的爆炸图。
 
 **数字孪生与可穿戴感知**　我研究城市数字孪生的可信性，也与产业伙伴合作，利用工人佩戴的设备采集第一视角视频，识别装配过程中的工具、零件和操作动作。
 
 ### 代表性工作
 
-我研究如何在虚拟环境中[精确摆放物体](/publications/2019-11-12-SlideVR)，如何通过[笔杆操作触摸屏](/publications/2021-05-27-PenShaft)，以及教练如何帮助初学者在[虚拟现实中练习乒乓球](/publications/2026-11-03-HumanCoach)。
+**三维交互**　[Extended VR Sliding](/publications/2019-11-12-SlideVR) 让用户沿物体表面滑动虚拟物体，也能将它抬起，放到空中的目标位置。
+
+{% include sliding.html %}
+
+**笔式与触控交互**　[PenShaft](/publications/2021-05-27-PenShaft) 让用户用无源触控笔的笔杆操作触摸屏。
+
+**虚拟现实中的技能学习**　我们研究[教练如何指导初学者在 VR 中练习乒乓球](/publications/2026-11-03-HumanCoach)，以及训练效果如何在虚拟和现实环境之间迁移。
 
 [研究项目](/zh/research/) · [论文与学位论文](/zh/publications/) · [专利检索](/zh/patents/)
 

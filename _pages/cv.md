@@ -20,9 +20,9 @@ Education
 Work experience
 ------
 * **Associate Research Fellow**, Ningbo Institute of Digital Twin, Eastern Institute of Technology · Jan 2026 – Present
-  * Study how people guide generative models to [create and edit 3D scenes](/research/#scene-generation) as part of a municipal key laboratory project.
+  * Study [multimodal 3D model generation and immersive editing in VR](/research/#scene-generation), including voice commands and virtual hand interaction for editing exploded views.
   * Lead research on wearable devices that recognize objects and detect actions in first-person video for industrial assembly.
-  * Led the development of two successful proposals on trustworthy digital twins for cities and immersive tools for creating 3D scenes.
+  * Led the development of two successful proposals on trustworthy digital twins for cities and immersive tools for 3D modeling.
 
 * **Sessional Instructor**, University of Toronto · Sep–Dec 2025
   * Taught [CCT 202 – Human-Machine Communication]({{ base_path }}/teaching/2025-uoft-cct202), covering perception, communication theory, ethics and privacy in AI and extended reality.

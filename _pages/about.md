@@ -10,13 +10,13 @@ redirect_from:
 
 <div class="profile-kicker">Human–Computer Interaction · <a href="/zh/" lang="zh-CN">中文主页</a></div>
 
-I’m an Associate Research Fellow at the [Ningbo Institute of Digital Twin (IDT)](https://idt.eitech.edu.cn/), [Eastern Institute of Technology (EIT)](https://www.eitech.edu.cn/). I study how people interact with intelligent systems, from guiding a model as it generates a 3D scene to practicing a physical skill in virtual reality.
+I’m an Associate Research Fellow at the [Ningbo Institute of Digital Twin (IDT)](https://idt.eitech.edu.cn/), [Eastern Institute of Technology (EIT)](https://www.eitech.edu.cn/). I study how people interact with intelligent systems, from generating 3D models with multimodal input to practicing a physical skill in virtual reality.
 
 {% include home-highlights.html %}
 
 ## Research
 
-My current research focuses on [interaction techniques for generating and editing 3D scenes](/research/#scene-generation). As part of a municipal key laboratory project, I study how people can guide a generative model and refine the scene it creates.
+My current research focuses on [multimodal 3D model generation and immersive editing in VR](/research/#scene-generation). In a municipal key laboratory project, I study how people can change a model by voice and use virtual hands to rearrange its parts in an exploded view.
 
 I also work on trustworthy digital twins of cities. With industrial partners, I study how wearable devices can recognize tools, parts and assembly actions from first-person video.
 
@@ -24,9 +24,13 @@ I also work on trustworthy digital twins of cities. With industrial partners, I 
 
 ### Selected work
 
-* **3D interaction.** [Extended VR Sliding](/publications/2019-11-12-SlideVR) helps people place virtual objects precisely by sliding them along surfaces.
-* **Pen and touch input.** [PenShaft](/publications/2021-05-27-PenShaft) turns the side of a battery-free stylus into an input device for touchscreens.
-* **Learning in VR.** In our [table tennis studies](/publications/2026-11-03-HumanCoach), we examined how coaches guide beginners in VR and how skills transfer between virtual and physical play.
+**3D interaction.** [Extended VR Sliding](/publications/2019-11-12-SlideVR) helps people place virtual objects precisely by sliding them along surfaces.
+
+{% include sliding.html %}
+
+**Pen and touch input.** [PenShaft](/publications/2021-05-27-PenShaft) turns the side of a battery-free stylus into an input device for touchscreens.
+
+**Learning in VR.** In our [table tennis studies](/publications/2026-11-03-HumanCoach), we examined how coaches guide beginners in VR and how skills transfer between virtual and physical play.
 
 ## Industry and teaching
 
