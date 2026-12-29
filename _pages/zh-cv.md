@@ -6,6 +6,7 @@ permalink: /zh/cv/
 author_profile: true
 ---
 
+{% include download-cv.html %}
 
 <h2 id="education">教育背景</h2>
 
@@ -37,8 +38,8 @@ author_profile: true
 <h2 id="awards">荣誉与奖励</h2>
 
 - 2024 年，华为 HarmonyOS 创新大赛一等奖
-- 2022 年，华为协作奖
-- 2021 年，华为跨团队支持奖、攻坚奖
+- 2022 年，华为协作共赢奖
+- 2021 年，华为周边支持奖与共克时艰奖
 - 2019 年、2017 年，西蒙菲莎大学研究生奖学金
 - 2019 年、2018 年、2016 年，西蒙菲莎大学交互艺术与技术学院差旅及小额科研资助
 - 2016 年，[ACM SUI 最佳展示奖](https://sigmr.vrsj.org/SUI2016/award.html)

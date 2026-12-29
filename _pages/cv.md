@@ -9,6 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
+{% include download-cv.html %}
 
 Education
 ------
