@@ -39,7 +39,7 @@
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
 </script>
 
-{% if page.collection == 'publications' or page.url == '/publications/' %}
+{% if page.collection == 'publications' or page.url == '/publications/' or page.url == '/zh/publications/' %}
 <script defer src="{{ base_path }}/assets/js/papers.js?v={{ site.time | date: '%s' }}"></script>
 {% endif %}
 

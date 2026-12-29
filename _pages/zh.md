@@ -14,10 +14,10 @@ description: "孙军渭，宁波数字孪生（东方理工）研究院副研究
 
 {% include stats.html %}
 <div class="research-totals">
-<a href="/publications/"><strong>{{ site.publications.size | minus: theses }}</strong>学术论文</a>
-<a href="/patents/"><strong>{{ grants | plus: china_grants }}</strong>中美授权专利</a>
-<a href="/talks/"><strong>{{ site.talks.size }}</strong>学术报告</a>
-<a href="/teaching/"><strong>{{ courses }}</strong>主讲课程</a>
+<a href="/zh/publications/"><strong>{{ site.publications.size | minus: theses }}</strong>学术论文</a>
+<a href="/zh/patents/"><strong>{{ grants | plus: china_grants }}</strong>中美授权专利</a>
+<a href="/zh/talks/"><strong>{{ site.talks.size }}</strong>学术报告</a>
+<a href="/zh/teaching/"><strong>{{ courses }}</strong>主讲课程</a>
 </div>
 
 ## 研究方向
@@ -28,7 +28,7 @@ description: "孙军渭，宁波数字孪生（东方理工）研究院副研究
 
 **虚拟现实与交互技术**　我研究如何在虚拟环境中[精确摆放物体](/publications/2019-11-12-SlideVR)，如何通过[笔杆操作触摸屏](/publications/2021-05-27-PenShaft)，以及教练如何帮助初学者在[虚拟现实中练习乒乓球](/publications/2026-11-03-HumanCoach)。
 
-[研究项目](/research/) · [论文与学位论文](/publications/) · [专利检索](/patents/)
+[研究项目](/zh/research/) · [论文与学位论文](/zh/publications/) · [专利检索](/zh/patents/)
 
 ## 近期动态
 
@@ -64,4 +64,4 @@ description: "孙军渭，宁波数字孪生（东方理工）研究院副研究
 
 我出生于天津，本科就读于[北京大学](https://www.pku.edu.cn/)智能科学与技术专业，随后在[加拿大西安大略大学计算机科学系](https://www.csd.uwo.ca/)研究医学图像分类，获得硕士学位。我在[西蒙菲莎大学交互艺术与技术学院](https://www.sfu.ca/siat.html)取得博士学位，导师为 [Wolfgang Stuerzlinger 教授](https://vvise.iat.sfu.ca/people/wolfgang-stuerzlinger)。
 
-[完整英文简历](/cv/) · [报告地图](/talkmap.html) · [东方理工官网](https://www.eitech.edu.cn/)
+[中文简历](/zh/cv/) · [英文简历](/cv/) · [报告地图](/zh/talkmap.html) · [东方理工官网](https://www.eitech.edu.cn/)

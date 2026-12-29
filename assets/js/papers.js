@@ -23,7 +23,7 @@
         row.el.hidden = !show;
         if (show) count++;
       }
-      tools.querySelector('[role=status]').textContent = count ?
+      tools.querySelector('[role=status]').textContent = document.documentElement.lang === 'zh-CN' ? (count + ' / ' + rows.length + ' 篇') : count ?
         count + ' of ' + rows.length + ' publications' : 'No matches. Try a different term or reset the filters.';
     }
     query.addEventListener('input', filter);

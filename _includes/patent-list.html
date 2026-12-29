@@ -2,7 +2,7 @@
 {% for kind in kinds %}
   {% assign records = site.patents | where: "patent_kind", kind | sort: "date" | reverse %}
   {% if records.size > 0 %}
-<h2 data-group="{{ kind }}">{% if kind == "grant" %}Granted Patents{% else %}Published Patent Applications{% endif %} ({{ records.size }})</h2>
+<h2 data-group="{{ kind }}">{% if page.lang == 'zh-CN' %}{% if kind == 'grant' %}美国授权专利{% else %}美国及 PCT 申请公布{% endif %}{% elsif kind == "grant" %}Granted Patents{% else %}Published Patent Applications{% endif %} ({{ records.size }})</h2>
 {% if include.cv %}<ul class="cv-records">{% endif %}
     {% for post in records %}
       {% if include.cv %}

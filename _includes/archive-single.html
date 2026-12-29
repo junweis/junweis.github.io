@@ -51,21 +51,23 @@
         {% elsif post.collection == 'teaching' %}
           <p class="entry-meta">{{ post.type }}, <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif post.collection == 'publications' %}
-          <p class="entry-meta">Published in <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
+          <p class="entry-meta">{% if page.lang == 'zh-CN' %}发表于 {% else %}Published in {% endif %}<i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif post.date %}
          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ post.date | default: "1900-01-01" | date_to_xmlschema }}">{{ post.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
         {% endif %}
 
-    {% if post.excerpt and site.read_more != 'enabled' %}
+    {% if page.lang == 'zh-CN' and site.data.summary_zh[post.url] %}
+    <p class="archive__item-excerpt">{{ site.data.summary_zh[post.url] }}</p>
+    {% elsif post.excerpt and site.read_more != 'enabled' %}
     <div class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</div>
     {% elsif post.excerpt and site.read_more == 'enabled' %}
     <p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}<strong><a href="{{ base_path }}{{ post.url }}" rel="permalink"> Read more</a></strong></p>
     {% endif %}
     
     {% if post.citation and post.paperurl %}
-      <p>Recommended citation: {{ post.citation }} <a href="{{ post.paperurl | replace: 'http://junweis.github.io', 'https://junweis.github.io' }}">{% if post.collection == 'patents' %}Google Patents{% elsif post.paperurl contains '.pdf' %}PDF{% else %}Thesis{% endif %}</a>{% include publication-index.html paper=post %}</p>
+      <p>{% if page.lang == 'zh-CN' %}{% if post.collection == "patents" %}文献信息：{% else %}引用格式：{% endif %}{% else %}Recommended citation: {% endif %}{{ post.citation }} <a href="{{ post.paperurl | replace: 'http://junweis.github.io', 'https://junweis.github.io' }}">{% if post.collection == 'patents' %}Google Patents{% elsif post.paperurl contains '.pdf' %}PDF{% else %}Thesis{% endif %}</a>{% include publication-index.html paper=post %}</p>
     {% elsif post.citation %}
-      <p>Recommended citation: {{ post.citation }} </p>
+      <p>{% if page.lang == 'zh-CN' %}{% if post.collection == "patents" %}文献信息：{% else %}引用格式：{% endif %}{% else %}Recommended citation: {% endif %}{{ post.citation }} </p>
     {% elsif post.paperurl %}
       <p>Download <a href=" {{ post.paperurl }} "><u>here</u></a></p>
     {% endif %}

@@ -630,3 +630,6 @@ html[data-theme="dark"] { @include night-palette(); }
 #patent-tools[hidden], [data-group][hidden], [data-patent][hidden], #china-patents[hidden] { display: none; }
 html[lang="zh-CN"] .page__content { line-height: 1.85; }
 html[lang="zh-CN"] .career summary { line-height: 1.65; }
+.cv-downloads { display: flex; gap: .7rem; flex-wrap: wrap; margin: 1rem 0; }
+html body .cv-downloads a { display: inline-block; background: #116278; color: white; padding: .65rem 1rem; border-radius: 8px; font-weight: 600; text-decoration: none; }
+html body .cv-downloads a:hover, html body .cv-downloads a:focus { background: #10445a; text-decoration: underline; }

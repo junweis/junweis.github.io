@@ -1,5 +1,10 @@
 {% include base_path %}
 
+{% assign switch_url = site.data.languages[page.url] %}
+{% if switch_url == nil and page.collection %}
+  {% assign switch_url = '/zh/' | append: page.collection | append: '/' %}
+  {% if page.collection == 'portfolio' %}{% assign switch_url = '/zh/research/' %}{% endif %}
+{% endif %}
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
@@ -13,9 +18,9 @@
               {% else %}
               {% assign domain = base_path %}
             {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}"{% if page.url == link.url or page.url contains link.url or link.url == '/talks/' and page.url == '/talkmap.html' %} aria-current="page"{% endif %}>{% if page.lang == "zh-CN" %}{{ site.data.zh.nav[link.title] }}{% else %}{{ link.title }}{% endif %}</a></li>
+            <li class="masthead__menu-item"><a href="{{ domain }}{% if page.lang == 'zh-CN' %}/zh{% endif %}{{ link.url }}"{% if page.url == link.url or page.url contains link.url or link.url == '/talks/' and page.url == '/talkmap.html' %} aria-current="page"{% endif %}>{% if page.lang == "zh-CN" %}{{ site.data.zh.nav[link.title] }}{% else %}{{ link.title }}{% endif %}</a></li>
           {% endfor %}
-          <li class="masthead__menu-item">{% if page.lang == 'zh-CN' %}<a href="/" lang="en">English</a>{% else %}<a href="/zh/" lang="zh-CN">中文</a>{% endif %}</li>
+          <li class="masthead__menu-item">{% if page.lang == 'zh-CN' %}<a href="{{ site.data.languages[page.url] | default: '/patents/' }}" lang="en">English</a>{% else %}<a href="{{ switch_url | default: '/zh/' }}" lang="zh-CN">中文</a>{% endif %}</li>
         </ul>
         <ul class="hidden-links hidden"></ul>
       </nav>

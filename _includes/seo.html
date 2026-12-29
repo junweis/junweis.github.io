@@ -39,9 +39,10 @@
   {% assign seo_author_twitter = seo_author_twitter | replace: "@", "" %}
 {% endif %}
 
-{% if page.url == '/' or page.lang == 'zh-CN' %}
-<link rel="alternate" hreflang="zh-CN" href="{{ '/zh/' | absolute_url }}">
-<link rel="alternate" hreflang="en" href="{{ '/' | absolute_url }}">
+{% if site.data.languages[page.url] %}
+{% assign en_path = page.url | remove_first: '/zh' %}
+<link rel="alternate" hreflang="zh-CN" href="{{ en_path | prepend: '/zh' | absolute_url }}">
+<link rel="alternate" hreflang="en" href="{{ en_path | absolute_url }}">
 {% endif %}
 <meta property="og:locale" content="{{ page.lang | default: site.locale | replace: "-", "_" }}">
 <meta property="og:site_name" content="{{ site.title }}">
@@ -52,7 +53,8 @@
   <meta property="og:url" content="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
 {% endif %}
 
-{% assign card_key = site.data.share_cards[page.url] | default: 'home' %}
+{% assign image_path = page.url | remove_first: '/zh' %}
+{% assign card_key = site.data.share_cards[image_path] | default: 'home' %}
 {% assign card_url = '/images/share/' | append: card_key | append: '.jpg' | absolute_url %}
 {% assign card_title = page.title | default: site.title | strip_html | escape_once %}
 {% if page.url == '/' %}{% assign card_title = 'Junwei Sun (孙军渭) | Human-Computer Interaction' %}{% endif %}

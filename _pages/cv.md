@@ -9,6 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
+{% include download-cv.html %}
+
 Education
 ------
 * **[Ph.D. in Human-Computer Interaction](/publications/2019-09-23-SFUThesis)**, Simon Fraser University, 2019
