@@ -30,9 +30,9 @@ description: "孙军渭，宁波数字孪生（东方理工）研究院副研究
 
 ### 代表性工作
 
-**三维交互**　[Extended VR Sliding](/publications/2019-11-12-SlideVR) 让用户沿物体表面滑动虚拟物体，也能将它抬起，放到空中的目标位置。
+**三维交互**　[SHIFT-Sliding 和 DEPTH-POP](/publications/2016-10-15-Sliding) 让用户用鼠标将物体抬离表面，并把它放到三维场景中不同深度的位置。
 
-{% include sliding.html %}
+{% include research-figure.html file="sliding.jpg" w="2144" h="612" paper="/publications/2016-10-15-Sliding" source="SUI 2016 · 图 1" caption="左图和中图展示 SHIFT-Sliding 如何改变滑动平面。右图中，用户保持光标不动，滚动鼠标滚轮，用 DEPTH-POP 在四个位置之间移动方块。" %}
 
 [Solar-Casting](/publications/2021-08-30-Solar) 帮助用户在 VR 中选中被遮挡的物体。
 
@@ -41,6 +41,10 @@ description: "孙军渭，宁波数字孪生（东方理工）研究院副研究
 **笔式与触控交互**　[PenShaft](/publications/2021-05-27-PenShaft) 让用户用无源触控笔的笔杆操作触摸屏。
 
 {% include research-figure.html file="pen.jpg" w="1166" h="331" paper="/publications/2021-05-27-PenShaft" source="PenShaft · AH 2021" caption="笔杆上的导电条让触摸屏感知笔杆。改变笔的倾角，接触点也随之变化。" %}
+
+**耳戴设备交互**　同一个轻触动作，能否通过改变位置来触发不同指令？我们研究了用户如何[在耳周不同区域做手势](/publications/2024-03-06-Earable)，无需直接触碰耳机。
+
+{% include research-figure.html file="ear.png" w="3000" h="1000" paper="/publications/2024-03-06-Earable" source="IMWUT 2024 · 图 1a" caption="从左到右，同样的轻触动作分别落在颧骨、太阳穴和下颌。" %}
 
 **虚拟现实中的技能学习**　我们研究[教练如何指导初学者在 VR 中练习乒乓球](/publications/2026-11-03-HumanCoach)，以及[现实训练如何影响虚拟比赛表现](/publications/2024-10-21-Pinging)。
 
@@ -51,6 +55,8 @@ description: "孙军渭，宁波数字孪生（东方理工）研究院副研究
 ## 产业与教学
 
 在华为多伦多人机交互实验室工作期间，我带领五人团队完成了[灵犀指向遥控器](/patents/2024-09-19-Devices)从原型到量产的研发。我的[专利](/zh/patents/)还涉及触控输入、可穿戴设备和多屏交互。我也指导了两名硕士实习生，研究三维操作与笔式交互。
+
+{% include remote-figures.html %}
 
 我曾在多伦多大学主讲[人机传播](/teaching/2025-uoft-cct202)，在西蒙菲莎大学主讲[艺术与设计中的多媒体编程](/teaching/2017-sfu-instructor)，通过现场编程和游戏项目帮助设计专业学生学习 Java。
 

@@ -54,8 +54,8 @@ end
 def expand(s)
   s.gsub(/{% include ([\w-]+\.html).*?%}/) { |tag| tag + File.read("_includes/#{$1}") }
 end
-{'/'=>['news.html','sliding.html','file="solar.jpg"','file="pen.jpg"','file="tennis.png"','career'], '/cv/'=>['download-cv.html','review-years.html','site.teaching reversed','site.publications reversed','patent-list.html','site.talks reversed'],
- '/research/'=>['id="scene-generation"','file="pen.jpg"','file="solar.jpg"','sliding.html','file="tennis.png"','id="industry"'],
+{'/'=>['news.html','file="sliding.jpg"','file="solar.jpg"','file="pen.jpg"','file="ear.png"','file="tennis.png"','remote-figures.html','career'], '/cv/'=>['download-cv.html','review-years.html','site.teaching reversed','site.publications reversed','patent-list.html','site.talks reversed'],
+ '/research/'=>['id="scene-generation"','file="pen.jpg"','file="ear.png"','file="solar.jpg"','file="sliding.jpg"','file="tennis.png"','id="industry"','remote-figures.html'],
  '/talks/'=>['talkmap.html','site.talks reversed'], '/talkmap.html'=>['/talkmap/map.html'],
  '/publications/'=>['id="paper-tools"','site.publications reversed'], '/patents/'=>['patent-tools.html','patent-list.html'],
  '/teaching/'=>['site.teaching reversed','assistant-courses.html']}.each do |path,marks|
@@ -65,8 +65,7 @@ end
     check.call(!positions.include?(-1) && positions == positions.sort, "Missing or reordered sections #{url}: #{marks.join(', ')}")
   end
 end
-(1..3).each { |i| check.call(File.size?("images/sliding-#{i}.jpg"), "Missing Sliding frame #{i}") }
-%w[pen.jpg solar.jpg tennis.png].each { |f| check.call(File.size?("images/research-#{f}"), "Missing research image #{f}") }
+%w[pen.jpg ear.png solar.jpg sliding.jpg tennis.png remote1.png remote2.png].each { |f| check.call(File.size?("images/research-#{f}"), "Missing research image #{f}") }
 %w[ZH EN].each do |lang|
   f = "files/Junwei-Sun-CV-#{lang}.pdf"
   check.call(File.size?(f) && File.read('_includes/download-cv.html').include?(f), "Missing CV #{lang}")

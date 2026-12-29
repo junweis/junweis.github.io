@@ -24,15 +24,19 @@ author_profile: true
 
 {% include research-figure.html file="pen.jpg" w="1166" h="331" paper="/publications/2021-05-27-PenShaft" source="PenShaft · AH 2021" caption="笔杆上的导电条让触摸屏感知笔杆。改变笔的倾角，接触点也随之变化。" %}
 
+同一个轻触动作，能否通过改变位置来触发不同指令？我们研究了用户如何[在耳周不同区域做手势](/publications/2024-03-06-Earable)，无需直接触碰耳机。
+
+{% include research-figure.html file="ear.png" w="3000" h="1000" paper="/publications/2024-03-06-Earable" source="IMWUT 2024 · 图 1a" caption="从左到右，同样的轻触动作分别落在颧骨、太阳穴和下颌。" %}
+
 ## 三维交互
 
 [Solar-Casting](/publications/2021-08-30-Solar) 帮助用户在 VR 中选中被遮挡的物体。
 
 {% include research-figure.html file="solar.jpg" w="2238" h="409" paper="/publications/2021-08-30-Solar" source="Solar-Casting · INTERACT 2021" caption="在手机屏幕上向上滑动，扩大球形区域。区域内进入视野的遮挡物变为半透明，露出红色目标。" %}
 
-[Extended VR Sliding](/publications/2019-11-12-SlideVR) 让用户沿场景表面滑动物体，再将它抬起，移动到空中的目标位置。
+[SHIFT-Sliding 和 DEPTH-POP](/publications/2016-10-15-Sliding) 让用户用鼠标将物体抬离表面，并把它放到三维场景中不同深度的位置。我们随后将沿表面滑动的操作扩展到了[虚拟现实](/publications/2019-11-12-SlideVR)。
 
-{% include sliding.html %}
+{% include research-figure.html file="sliding.jpg" w="2144" h="612" paper="/publications/2016-10-15-Sliding" source="SUI 2016 · 图 1" caption="左图和中图展示 SHIFT-Sliding 如何改变滑动平面。右图中，用户保持光标不动，滚动鼠标滚轮，用 DEPTH-POP 在四个位置之间移动方块。" %}
 
 ## 虚拟现实中的技能学习
 
@@ -43,6 +47,8 @@ author_profile: true
 <h2 id="industry">华为产业研发</h2>
 
 **灵犀指向遥控器**　我带领由硬件、人因和软件研究人员组成的五人团队，围绕大屏指向与标注完成原型开发和产品量产。[相关专利](/patents/CN118355357A/)
+
+{% include remote-figures.html %}
 
 **触屏感知**　我在安卓平板上开发基于电容感知的物体检测原型，并负责使用深度学习区分触屏输入的项目。
 

@@ -23,15 +23,19 @@ I also study how to make digital twins of cities trustworthy. In a separate coll
 
 {% include research-figure.html file="pen.jpg" w="1166" h="331" paper="/publications/2021-05-27-PenShaft" source="PenShaft · AH 2021" caption="Conductive strips let the touchscreen detect the pen shaft. Changing the angle changes the points of contact." %}
 
+Can the same tap trigger different commands? We studied how people [tap different regions around the ear](/publications/2024-03-06-Earable) without touching the earbud.
+
+{% include research-figure.html file="ear.png" w="3000" h="1000" paper="/publications/2024-03-06-Earable" source="IMWUT 2024 · Fig. 1a" caption="The same tap on the cheekbone, temple and jaw, from left to right." %}
+
 ## 3D interaction
 
 [Solar-Casting](/publications/2021-08-30-Solar) helps users select objects hidden behind other objects in VR.
 
 {% include research-figure.html file="solar.jpg" w="2238" h="409" paper="/publications/2021-08-30-Solar" source="Solar-Casting · INTERACT 2021" caption="Swipe up on the phone to expand the sphere. Objects inside it and in view become translucent, revealing the red target." %}
 
-[Extended VR Sliding](/publications/2019-11-12-SlideVR) lets users slide an object along a surface, lift it away from that surface and position it in midair.
+[SHIFT-Sliding and DEPTH-POP](/publications/2016-10-15-Sliding) let people use a mouse to lift objects off surfaces and place them at different depths in a 3D scene. We later extended surface sliding to [virtual reality](/publications/2019-11-12-SlideVR).
 
-{% include sliding.html %}
+{% include research-figure.html file="sliding.jpg" w="2144" h="612" paper="/publications/2016-10-15-Sliding" source="SUI 2016 · Fig. 1" caption="Left and center, SHIFT-Sliding changes the sliding plane. Right, DEPTH-POP moves the cube between four positions with the mouse wheel while the cursor stays still." %}
 
 ## Learning physical skills in VR
 
@@ -42,6 +46,8 @@ Table tennis gives us a way to study how movement skills transfer between physic
 <h2 id="industry">Industry projects at Huawei</h2>
 
 **Lingxi pointing remote.** I led a five-person team of hardware engineers, human factors researchers and software developers. We developed the remote from an early prototype into a commercial product for large displays. [Related patent on remote control and annotation](/patents/2024-09-19-Devices)
+
+{% include remote-figures.html %}
 
 **Touchscreen sensing.** I built Android prototypes that used capacitive sensing to detect objects on a tablet. I also led a project using deep learning to classify touchscreen input.
 

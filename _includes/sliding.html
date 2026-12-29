@@ -1,8 +1,0 @@
-<figure class="research-figure sliding-demo">
-<div class="sliding-frames">
-{% for frame in (1..3) %}
-<img src="/images/sliding-{{ frame }}.jpg" alt="" width="145" height="109" loading="lazy">
-{% endfor %}
-</div>
-<figcaption>{% if page.lang == 'zh-CN' %}从左到右，控制器射线选中绿色方块，将它抬离地面（变为青色），再移至半透明的红色目标处。{% else %}From left to right, the user selects the green block with a controller ray, lifts it off the floor (it turns cyan) and moves it to the translucent red target.{% endif %} · <a href="/files/3359996.3364251.pdf#page=2">VRST 2019 · {% if page.lang == 'zh-CN' %}图 1{% else %}Fig. 1{% endif %}</a></figcaption>
-</figure>

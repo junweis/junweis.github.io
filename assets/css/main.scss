@@ -40,14 +40,19 @@
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 /* Research figures */
-.sliding-demo .sliding-frames {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: .5em;
-  max-width: 570px;
-}
 .research-figure {
-  display: block; margin: 1.5em 0; width: 100%;
-  img { display: block; width: 100%; height: auto; border-radius: 8px; }
+  display: block;
+  width: 100%;
+  max-width: none;
+  margin: 1.5em 0;
+  > a, .remote-drawings { display: block; width: 100%; }
+  img { display: block; margin: 0; width: 100%; height: auto; border-radius: 8px; }
+  .remote-drawings {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    background: white;
+    border-radius: 8px;
+    a { display: block; min-width: 0; }
+  }
   figcaption { color: inherit; font-size: .85em; line-height: 1.5; margin-top: .55em; }
 }
