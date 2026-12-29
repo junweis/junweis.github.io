@@ -14,7 +14,7 @@ redirect_from:
 Education
 ------
 * **[Ph.D. in Human-Computer Interaction](/publications/2019-09-23-SFUThesis)**, Simon Fraser University, 2019 (supervised by [Dr. Wolfgang Stuerzlinger](https://vvise.iat.sfu.ca/people/wolfgang-stuerzlinger))
-* **[M.Sc. in Computer Science](/publications/2012-12-21-UWOThesis)**, Western University, 2012 (machine learning and computer vision, supervised by Dr. Olga Veksler)
+* **[M.Sc. in Computer Science](/publications/2012-12-21-UWOThesis)**, Western University, 2012 (machine learning and computer vision, supervised by Dr. [Olga Veksler](https://cs.uwaterloo.ca/~oveksler/))
 * **B.Sc. in Intelligence Science and Technology**, Peking University, 2011
 
 Work experience

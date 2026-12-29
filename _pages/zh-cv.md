@@ -11,7 +11,7 @@ author_profile: true
 <h2 id="education">教育背景</h2>
 
 - **人机交互博士**，西蒙菲莎大学交互艺术与技术学院，2019 年。导师 [Wolfgang Stuerzlinger](https://vvise.iat.sfu.ca/people/wolfgang-stuerzlinger)。[博士论文](/publications/2019-09-23-SFUThesis)
-- **计算机科学硕士**，西安大略大学，2012 年，研究机器学习与计算机视觉。导师 Olga Veksler。[硕士论文](/publications/2012-12-21-UWOThesis)
+- **计算机科学硕士**，西安大略大学，2012 年，研究机器学习与计算机视觉。导师 [Olga Veksler](https://cs.uwaterloo.ca/~oveksler/)。[硕士论文](/publications/2012-12-21-UWOThesis)
 - **智能科学与技术学士**，北京大学，2011 年。
 
 <h2 id="work-experience">工作与科研经历</h2>

@@ -80,6 +80,6 @@ description: "孙军渭，宁波数字孪生（东方理工）研究院副研究
 
 ## 个人背景
 
-我出生于天津，本科就读于[北京大学](https://www.pku.edu.cn/)智能科学与技术专业，随后在[加拿大西安大略大学计算机科学系](https://www.csd.uwo.ca/)研究医学图像分类，获得硕士学位。我在[西蒙菲莎大学交互艺术与技术学院](https://www.sfu.ca/siat.html)取得博士学位，导师为 [Wolfgang Stuerzlinger 教授](https://vvise.iat.sfu.ca/people/wolfgang-stuerzlinger)。
+我出生于天津，本科就读于[北京大学](https://www.pku.edu.cn/)智能科学与技术专业，随后在[加拿大西安大略大学计算机科学系](https://www.csd.uwo.ca/)攻读硕士学位，在 [Olga Veksler](https://cs.uwaterloo.ca/~oveksler/) 教授的指导下研究医学图像分类。我在[西蒙菲莎大学交互艺术与技术学院](https://www.sfu.ca/siat.html)取得博士学位，导师为 [Wolfgang Stuerzlinger 教授](https://vvise.iat.sfu.ca/people/wolfgang-stuerzlinger)。
 
 [中文简历](/zh/cv/) · [英文简历](/cv/) · [学术报告](/zh/talks/) · [教学经历](/zh/teaching/) · [报告地图](/zh/talkmap.html)
