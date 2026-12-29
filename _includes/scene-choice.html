@@ -1,0 +1,24 @@
+{% assign chinese = false %}{% if page.lang == 'zh-CN' %}{% assign chinese = true %}{% endif %}
+<fieldset class="scene-choice">
+<legend>{% if chinese %}把餐桌移到窗边{% else %}Move the table to the window{% endif %}</legend>
+<input type="radio" name="placement" id="room-start" checked><label for="room-start">{% if chinese %}原始布局{% else %}Original{% endif %}</label>
+<input type="radio" name="placement" id="room-single"><label for="room-single">{% if chinese %}只移餐桌{% else %}Table only{% endif %}</label>
+<input type="radio" name="placement" id="room-set"><label for="room-set">{% if chinese %}桌椅一起移{% else %}Table and chairs{% endif %}</label>
+<svg viewBox="0 0 720 290" aria-hidden="true" focusable="false">
+<defs>
+<pattern id="planks" width="64" height="32" patternUnits="userSpaceOnUse"><rect width="64" height="32" fill="#f6eee1"/><path d="M0 0H64M32 0V32" stroke="#ece0cf"/></pattern>
+<linearGradient id="sun"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<g id="seat"><rect x="-27" y="-22" width="54" height="48" rx="12" fill="#195461"/><rect x="-24" y="-22" width="48" height="39" rx="9" fill="#428980"/><path d="M-20 19 Q0 25 20 19" stroke="#0f404c" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+<g id="pot"><circle r="23" fill="#c4724a"/><path d="M0 0Q-50 -9 -29 -29Q-9 -35 0 0Q12 -54 31 -22Q43 -5 0 0Q47 3 25 25Q6 42 0 0Q-12 47 -32 21Q-43 6 0 0" fill="#367766"/><ellipse rx="10" ry="23" transform="rotate(-40)" fill="#82b278"/></g>
+</defs>
+<rect x="6" y="6" width="708" height="278" rx="16" stroke="#294555" stroke-width="9" fill="url(#planks)"/>
+<path d="M704 42L370 126V276L704 248Z" fill="url(#sun)"/>
+<path d="M714 42V248" stroke="#77c7de" stroke-width="12"/>
+<path d="M714 46V244" stroke="white" stroke-width="3"/>
+<text x="681" y="145" transform="rotate(-90 681 145)" fill="#214452" text-anchor="middle" font-size="19">{% if chinese %}窗户{% else %}Window{% endif %}</text>
+<use href="#pot" x="60" y="58"/><use href="#pot" x="62" y="231"/>
+<g class="room-seats"><use href="#seat" x="182" y="225"/><use href="#seat" x="270" y="225"/><use href="#seat" transform="translate(182 65) rotate(180)"/><use href="#seat" transform="translate(270 65) rotate(180)"/></g>
+<g class="room-table"><rect x="127" y="94" width="198" height="111" rx="18" fill="#73472c" opacity=".22"/><rect x="126" y="87" width="198" height="110" rx="18" fill="#e4ad62" stroke="#ab6c35" stroke-width="3"/><circle cx="225" cy="142" r="25" fill="#fff6df"/><circle cx="216" cy="136" r="10" fill="#d95b37"/><circle cx="232" cy="149" r="10" fill="#ffb331"/><circle cx="234" cy="132" r="8" fill="#88a656"/></g>
+</svg>
+<span class="room-note">{% if chinese %}交互示意图 · 选择移动范围，比较桌椅的位置。{% else %}Concept illustration · Choose which objects move and compare the layouts.{% endif %}</span>
+</fieldset>
