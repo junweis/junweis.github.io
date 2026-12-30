@@ -1,0 +1,8 @@
+{% if include.paper.bibtex %}
+<details class="bib-panel">
+<summary>BibTeX</summary>
+<pre><code>{{ include.paper.bibtex | escape }}</code></pre>
+<button type="button" class="copy-bib" hidden>Copy BibTeX</button>
+<span role="status"></span>
+</details>
+{% endif %}

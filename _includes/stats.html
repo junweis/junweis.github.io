@@ -1,0 +1,5 @@
+{% assign theses = site.publications | where_exp: "p", "p.venue contains 'Thesis'" | size %}
+{% assign grants = site.patents | where: "patent_kind", "grant" | size %}
+{% capture chinese %}{% include patents-cn.html %}{% endcapture %}
+{% assign china_grants = chinese | split: '<strong>授权公告</strong>' | size | minus: 1 %}
+{% assign courses = site.teaching | where: "type", "Sessional Instructor" | size %}

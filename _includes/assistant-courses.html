@@ -1,0 +1,7 @@
+<ul>
+{% for subject in include.courses %}
+  <li><strong>{{ subject.code | escape }}</strong> – {{ subject.title | escape }}{% if include.detail %}<br>
+  <span class="entry-meta">{{ subject.terms }}</span><br>
+  {{ subject.note | escape }}{% endif %}</li>
+{% endfor %}
+</ul>

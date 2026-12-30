@@ -1,0 +1,9 @@
+<section class="career" id="timeline" aria-labelledby="career-title">
+<h2 id="career-title">Academic and industry timeline</h2>
+{% for step in site.data.career %}
+<details>
+<summary><span>{{ step.period }}</span><strong>{{ step.place }}</strong></summary>
+<p>{{ step.role }} <a href="{{ step.url }}">{{ step.link }}</a></p>
+</details>
+{% endfor %}
+</section>

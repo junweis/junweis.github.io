@@ -1,0 +1,6 @@
+{% assign record = include.record %}
+<p class="page__date">
+  <strong>{% if record.patent_kind == "grant" %}Granted{% else %}Application published{% endif %}</strong>
+  <time datetime="{{ record.date | date: '%Y-%m-%d' }}">{{ record.date | date: "%B %d, %Y" }}</time>
+  · {{ record.venue }} · <a href="{{ record.paperurl }}">{{ record.patent_number }}</a>
+</p>

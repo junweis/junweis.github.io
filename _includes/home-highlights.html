@@ -1,0 +1,9 @@
+{% include stats.html %}
+<div class="research-totals">
+<a href="/publications/"><strong>{{ site.publications.size | minus: theses }}</strong>Papers</a>
+<a href="/patents/"><strong>{{ grants | plus: china_grants }}</strong>US &amp; Chinese patents granted</a>
+<a href="/talks/"><strong>{{ site.talks.size }}</strong>Talks</a>
+<a href="/teaching/"><strong>{{ courses }}</strong>Courses taught as instructor</a>
+</div>
+
+{% include news.html %}

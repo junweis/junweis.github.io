@@ -1,0 +1,32 @@
+- years: "2024"
+  name: First Prize, HarmonyOS Innovation Competition
+  issuer: Huawei
+  selected: true
+- years: "2022"
+  name: Win-Win Collaboration Award
+  issuer: Huawei
+- years: "2021"
+  name: Cross-Team Support Award and Overcoming Challenges Together Award
+  issuer: Huawei
+- years: "2019, 2017"
+  name: Graduate Fellowship
+  issuer: Simon Fraser University
+  selected: true
+- years: "2019, 2018, 2016"
+  name: Travel and Minor Research Award
+  issuer: School of Interactive Arts and Technology, Simon Fraser University
+- years: "2016"
+  name: Best Demonstration Award
+  url: https://sigmr.vrsj.org/SUI2016/award.html
+  work: SHIFT-Sliding and DEPTH-POP for 3D Positioning
+  issuer: ACM Symposium on Spatial User Interaction
+  selected: true
+- years: "2010"
+  name: Third Prize, Mathematical Modeling and Computer Applications Competition
+  issuer: Peking University
+- years: "2009"
+  name: Third Prize, Programming Competition
+  issuer: Peking University
+- years: "2007"
+  name: Bronze Medal, Chinese Mathematical Olympiad
+  issuer: Chinese Mathematical Society

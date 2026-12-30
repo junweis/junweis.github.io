@@ -1,0 +1,49 @@
+- period: 2026–present
+  place: Ningbo Institute of Digital Twin, EIT
+  role: I study multimodal 3D model generation, immersive editing in VR and digital twins of cities as an associate research fellow.
+  link: Current research
+  url: /research/
+  place_zh: 宁波数字孪生（东方理工）研究院
+  role_zh: 副研究员，研究多模态三维模型生成、虚拟现实中的沉浸式编辑和城市数字孪生。
+- period: "2025"
+  place: University of Toronto
+  role: I taught Human-Machine Communication as a sessional instructor.
+  link: CCT 202
+  url: /teaching/2025-uoft-cct202
+  place_zh: 多伦多大学
+  role_zh: 主讲 CCT 202 人机传播课程。
+- period: 2019–2025
+  place: Huawei HMI Lab
+  role: I led a team that brought a pointing remote for large displays into production.
+  link: Industry projects
+  url: /research/#industry
+  place_zh: 华为人机交互实验室
+  role_zh: 研究科学家，带领团队研发大屏指向遥控器。
+- period: 2014–2019
+  place: Simon Fraser University
+  role: My doctoral research explored how people position objects in 3D environments.
+  link: Ph.D. thesis
+  url: /publications/2019-09-23-SFUThesis
+  place_zh: 西蒙菲莎大学
+  role_zh: 攻读博士学位，研究三维环境中的物体定位。
+- period: 2013–2014
+  place: York University
+  role: As a research assistant, I studied 3D manipulation and text entry.
+  link: Work experience
+  url: /cv/#work-experience
+  place_zh: 约克大学
+  role_zh: 担任研究助理，研究三维操作与文本输入。
+- period: 2011–2012
+  place: Western University
+  role: I used machine learning to classify tissue images for my master’s in computer science.
+  link: M.Sc. thesis
+  url: /publications/2012-12-21-UWOThesis
+  place_zh: 西安大略大学
+  role_zh: 攻读计算机科学硕士学位，研究医学图像分类。
+- period: 2007–2011
+  place: Peking University
+  role: I studied Intelligence Science and Technology and worked on face recognition.
+  link: Education
+  url: /cv/#education
+  place_zh: 北京大学
+  role_zh: 就读智能科学与技术专业，毕业课题为基于机器学习的人脸识别。

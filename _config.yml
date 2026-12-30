@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Junwei Sun"
 title_separator          : "-"
 name                     : &name "Junwei Sun"
-description              : &description "personal description"
+description              : &description "Junwei Sun studies multimodal 3D model generation, immersive editing in VR, digital twins and wearable computing at Eastern Institute of Technology."
 url                      : https://junweis.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "junweis/junweis.github.io"
@@ -73,7 +73,7 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               : false # false (default), "google", "google-universal", "custom"
   google:
     tracking_id          :
 
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Junwei Sun"
   avatar           : "profile.jpg"
-  bio              : "I am a researcher at the Ningbo Institute of Digital Twin, Eastern Institute of Technology."
+  bio              : "Associate Research Fellow, Ningbo Institute of Digital Twin, Eastern Institute of Technology."
   location         : "Ningbo, China"
   employer         :
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
@@ -123,6 +123,8 @@ include:
   - _pages
   - files
 exclude:
+  - markdown_generator
+  - _legacy
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

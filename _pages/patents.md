@@ -5,12 +5,8 @@ permalink: /patents/
 author_profile: true
 ---
 
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
+Select a title for a summary or a document number for the original patent record. The list covers China, the United States and PCT applications.
 
-{% include base_path %}
+{% include patent-tools.html %}
 
-{% for post in site.patents reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+{% include patent-list.html %}

@@ -111,6 +111,20 @@ blockquote {
 
 /* links */
 
+.archive a, .page__content a {
+  text-underline-offset: 0.17em;
+  text-decoration-thickness: 1px;
+
+  &:hover {
+    color: $link-color-hover;
+    text-decoration-thickness: 2px;
+  }
+}
+
+.archive__item-title, .page__title {
+  text-wrap: balance;
+}
+
 a {
   &:focus {
     @extend %tab-focus;
@@ -120,6 +134,11 @@ a {
   &:active {
     outline: 0;
   }
+}
+
+a:focus-visible, button:focus-visible {
+  outline: 2px solid $link-color;
+  outline-offset: 3px;
 }
 
 /* code */

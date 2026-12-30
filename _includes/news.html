@@ -1,0 +1,16 @@
+<h2 id="news">{% if page.lang == 'zh-CN' %}近期动态{% else %}News{% endif %}</h2>
+<ul class="academic-log">
+{% for item in site.data.news limit:5 %}
+<li><span>{% if page.lang == 'zh-CN' %}{{ item.date | date: '%Y年%m月' }}{% else %}{{ item.date }}{% endif %}</span><a href="{{ item.url }}">{% if page.lang == 'zh-CN' %}{{ item.zh | default: item.text }}{% else %}{{ item.text }}{% endif %}</a></li>
+{% endfor %}
+</ul>
+{% if site.data.news.size > 5 %}
+<details class="older-news">
+<summary>{% if page.lang == 'zh-CN' %}更多动态{% else %}Earlier news{% endif %}</summary>
+<ul class="academic-log">
+{% for item in site.data.news offset:5 %}
+<li><span>{% if page.lang == 'zh-CN' %}{{ item.date | date: '%Y年%m月' }}{% else %}{{ item.date }}{% endif %}</span><a href="{{ item.url }}">{% if page.lang == 'zh-CN' %}{{ item.zh | default: item.text }}{% else %}{{ item.text }}{% endif %}</a></li>
+{% endfor %}
+</ul>
+</details>
+{% endif %}

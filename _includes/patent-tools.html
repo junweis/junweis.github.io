@@ -1,0 +1,9 @@
+<form id="patent-tools" hidden>
+<label>Search · 搜索<input type="search" placeholder="Title, number, keyword · 标题或编号"></label>
+<label>Office · 公开机构<select name="office"><option value="">All · 全部</option><option value="CN">CN · 中国</option><option value="US">US · 美国</option><option value="WO">WO · PCT 国际公布</option></select></label>
+<label>Document · 文献类型<select name="kind"><option value="">All · 全部</option><option value="grant">Granted · 授权</option><option value="application">Published · 申请公布</option></select></label>
+<label>Topic · 技术领域<select name="topic"><option value="">All · 全部</option><option value="touch">Pen &amp; touch · 笔和触控</option><option value="display">Multi-screen · 多屏协同</option><option value="remote">Remote control · 遥控</option><option value="wear">Wearables · 可穿戴设备</option><option value="video">First-person video · 第一视角视频</option><option value="voice">Voice · 语音</option><option value="info">Information processing · 信息处理</option></select></label>
+<output aria-live="polite"></output><button type="reset">Reset · 重置</button>
+</form>
+<p class="patent-note">Filters use the main document in each entry. Related filings are linked within each record. Counts refer to records, not unique inventions or current legal status.<br>按主文献筛选。条数包含不同地区的同族记录，文献类型不代表当前法律状态。</p>
+<script defer src="/assets/js/patents.js"></script>
