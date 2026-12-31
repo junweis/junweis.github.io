@@ -2,13 +2,13 @@
 require 'yaml'
 require 'json'
 cards = {}
-Dir['_pages/*','_publications/*.md','_talks/*.md','_teaching/*.md','_patents/*.md','_portfolio/*.md'].each do |path|
+Dir['_pages/*','_publications/*.md','_talks/*.md','_teaching/*.md','_patents/*.md'].each do |path|
   row = YAML.load_file(path)
   next unless row.is_a?(Hash) && row['title']
-  url = row['permalink'] || "/portfolio/#{File.basename(path,'.md')}/"
+  url = row['permalink'] || next
   key = url == '/' ? 'home' : url.split('/').reject(&:empty?).join('-').sub(/\.html$/,'')
   group = path.split('/').first
-  label = {'_talks'=>'Talks','_teaching'=>'Teaching','_patents'=>'Patents','_portfolio'=>'Projects'}[group] || 'Academic profile'
+  label = {'_talks'=>'Talks','_teaching'=>'Teaching','_patents'=>'Patents'}[group] || 'Academic profile'
   label = row['venue'] if group == '_publications'
   label += "  /  #{row['date'].to_s[0,4]}" if row['date']
   title = url == '/' ? 'Junwei Sun  孙军渭' : row['title'].gsub(/<[^>]+>/,'')

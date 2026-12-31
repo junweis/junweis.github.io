@@ -3,7 +3,6 @@
 {% assign switch_url = site.data.languages[page.url] %}
 {% if switch_url == nil and page.collection %}
   {% assign switch_url = '/zh/' | append: page.collection | append: '/' %}
-  {% if page.collection == 'portfolio' %}{% assign switch_url = '/zh/research/' %}{% endif %}
 {% endif %}
 <div class="masthead">
   <div class="masthead__inner-wrap">
