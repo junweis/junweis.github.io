@@ -1,13 +1,29 @@
-name: Bilingual site checks
-on: [push, pull_request, workflow_dispatch]
+name: Site links and bilingual checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 1 * * 1'
 permissions:
   contents: read
 jobs:
   parity:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
       - run: ruby .github/bilingual.rb
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Check links, sitemap coverage and bilingual content
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == schedule || "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            python3 .github/audit.py _site --external
+          else
+            python3 .github/audit.py _site
+          fi

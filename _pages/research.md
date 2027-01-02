@@ -45,7 +45,7 @@ Can the same tap trigger different commands? We studied how people [tap differen
 
 <h2 id="industry">Industry projects at Huawei</h2>
 
-**Lingxi pointing remote.** I led a five-person team of hardware engineers, human factors researchers and software developers. We developed the remote from an early prototype into a commercial product for large displays. [Related patent on remote control and annotation](/patents/2024-09-19-Devices)
+**Lingxi pointing remote.** I led a five-person team of hardware engineers, human factors researchers and software developers. We developed the remote from an early prototype into a commercial product for large displays. Related patents · [US](/patents/2024-09-19-Devices) · [China](/patents/CN118355357A/)
 
 {% include remote-figures.html %}
 

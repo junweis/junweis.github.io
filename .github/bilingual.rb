@@ -70,5 +70,23 @@ end
   f = "files/Junwei-Sun-CV-#{lang}.pdf"
   check.call(File.size?(f) && File.read('_includes/download-cv.html').include?(f), "Missing CV #{lang}")
 end
+cn = File.read('_includes/patents-cn.html')
+entries = cn.scan(/<article data-patent="(CN\d+[AB])" data-kind="(\w+)"[^>]*>(.*?)<\/article>/m)
+ids = pages.keys.grep(%r{^/patents/CN}).map { |u| u.split('/').last }
+check.call(entries.map(&:first).sort == ids.sort, "Chinese patent list and detail pages differ")
+entries.group_by { |e| e[1] }.each do |kind, rows|
+  check.call(cn.match?(/data-group="cn-#{kind}">[^<]*\(#{rows.size}\)/), "Wrong #{kind} count")
+end
+entries.each do |id, kind, html|
+  url = "/patents/#{id}/"
+  body = pages[url].to_s
+  title = body[/^title: "(.+)"$/,1]
+  grant = id.end_with?('B')
+  status = grant ? '授权公告' : '申请公布'
+  check.call(kind == (grant ? 'grant' : 'application'), "Wrong status #{id}")
+  check.call(html.include?(%Q{href="#{url}">#{title}</a>}), "Wrong link or title #{id}")
+  stamp = /<strong>#{status}<\/strong>(?: \d{4}-\d{2}-\d{2})?/
+  check.call(html[stamp] && html[stamp] == body[stamp], "Wrong date or status #{id}")
+end
 abort errors.join("\n") unless errors.empty?
 puts "OK: #{pairs.size/2} page pairs, #{summaries.size} summaries, #{cards.size} share mappings."
